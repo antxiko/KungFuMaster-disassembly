@@ -1,0 +1,2877 @@
+# Notas de Kung Fu Master. L nombre, C comentario, B cabecera, D datos, F anchura
+D 0x8000 0x8010 cabecera "AB" y la direccion de INIT, 0x8010
+D 0x96C1 0x96C7 dificultad Seis cifras: cada cuanto se mueven los enemigos y cada cuanto se mira la palanca
+D 0x96C7 0x96CC barra_llena Como empieza la barra de la derecha
+D 0x9E06 0x9E1A por_donde_se_escapa_el_trozo Cuatro rumbos de cinco bytes: cual, donde da la vuelta y hacia donde sigue
+D 0x9E1A 0x9E29 esquinas_de_la_huida Cinco esquinas: linea, columna y rumbo
+D 0xA899 0xA8A1 registros_del_video Los ocho registros
+D 0xA8A1 0xAA42 dibujos_del_maestro Cuantos, y 13 sprites de 16 por 16. Los que miran a la izquierda se sacan dandoles la vuelta
+D 0xAA42 0xAA74 huecos_de_otras_posturas Que lineas son iguales a la de arriba
+D 0xAA74 0xAB85 dibujos_de_otras_posturas Las demas lineas: el maestro de frente y de espaldas
+D 0xAB85 0xAC06 dibujos_del_puno Cuatro sprites
+D 0xAC06 0xAC87 dibujos_de_la_patada Cuatro sprites
+D 0xAC87 0xAD6C un_enemigo_que_llega Cinco dibujos, cada vez mas grande
+D 0xAD6C 0xAE2F enemigo_de_lado Tres posturas
+D 0xAE2F 0xAEF2 enemigo_que_baja Tres posturas
+D 0xAEF2 0xAFB5 enemigo_que_sube Tres posturas
+D 0xAFB5 0xAFF7 dibujos_de_la_estrella Dos
+D 0xAFF7 0xB039 dibujos_del_cuchillo Dos
+D 0xB039 0xB03D huecos_de_la_llave Lo mismo que el otro
+D 0xB03D 0xB06C dibujos_de_la_llave Los tres trozos
+D 0xB06C 0xB078 huecos_de_la_nube Lo mismo
+D 0xB078 0xB0B7 dibujos_de_la_nube La de los golpes y el aro de los muertos
+D 0xB0B7 0xB0BC ultimo_sprite Linea D0h: no se pintan mas
+D 0xB0BC 0xB15C fichas_del_principio Veinte cosas: numero y siete datos
+D 0xB15C 0xB16C posturas_hacia_la_derecha Cuatro de cuatro
+D 0xB16C 0xB17C posturas_hacia_la_izquierda Cuatro de cuatro
+D 0xB17C 0xB18C posturas_hacia_arriba Cuatro de cuatro
+D 0xB18C 0xB19C posturas_hacia_abajo Cuatro de cuatro
+D 0xB19C 0xB1AA por_donde_llegan Linea y columna de cada paso
+D 0xB1AA 0xB1C6 lo_que_no_se_pisa Los caracteres de las columnas y de las vasijas
+D 0xB1C6 0xB1C8 lo_que_no_se_pisa_al_pegar Solo la pared
+D 0xB1C8 0xB1D2 sin_leer Diez bytes que no lee nadie
+D 0xB1D2 0xB20E donde_van_las_vasijas Sesenta sitios
+D 0xB20E 0xB21E letrero_player "PLAYER     READY"
+D 0xB21E 0xB22A letrero_game_over "GAME  OVER "
+D 0xB22A 0xB236 rayas_de_la_barra Los doce caracteres de la derecha del marcador
+D 0xB236 0xB242 donde_va_la_llave Tres sitios: direccion, linea y columna
+D 0xB242 0xB297 letreros_del_titulo "ASCII COPORATION", con la errata; "PRESENTS", "MASS TAEL LTD'S", "KUNG FU MASTER" y "(C)1983 MASS TAEL LTD"
+D 0xB297 0xB328 letreros_del_menu Los niveles para uno y para dos
+D 0xB328 0xB352 letreros_de_las_palancas "ONE JOYSTICK" y "TWO JOYSTICK"
+D 0xB352 0xB37A como_rodear Ocho grupos de cinco: donde estaba, hacia donde iba y por donde prueba
+D 0xB37A 0xB39A como_seguir_rodeando Cuatro listas de ocho
+D 0xB39A 0xB416 huecos_de_los_caracteres Que lineas son iguales a la de arriba
+D 0xB416 0xB77B dibujos_de_los_caracteres Las salas, las vasijas, los ladrillos y las letras
+D 0xB77B 0xB7E6 colores_de_los_caracteres Parejas: cuantas lineas y de que color
+D 0xB7E6 0xB7F4 huecos_del_marcador Lo mismo que los otros
+D 0xB7F4 0xB81F marcador Los dos renglones de arriba
+D 0xB81F 0xB94D sala_1 Por trozos: un caracter repetido, o varios sueltos
+D 0xB94D 0xBA7E sala_2 Igual
+D 0xBA7E 0xBBD1 sala_3 Igual
+D 0xBD4F 0xBDDF notas 72 notas: seis octavas
+D 0xBDDF 0xBDF1 musica_de_perder Voces A y B
+D 0xBDF1 0xBE3D musica_de_fase_hecha Voces A y B, y sus notas
+D 0xBE3D 0xBEE5 musica_de_empezar Voces A y B, y sus notas
+D 0xBEE5 0xBEFB ruido_de_golpear Una voz
+D 0xBEFB 0xBF19 ruido_de_romper Una voz
+D 0xBF19 0xBF59 musica_de_morir Voces A y B
+D 0xBF59 0xBF77 musica_de_maestro_mas Una voz
+D 0xBF77 0xBF85 aviso_de_poco_tiempo Una voz
+D 0xBF85 0xBF99 aviso_de_la_llave Una voz
+D 0xBF99 0xBFC0 ruido_de_lo_que_vuela La estrella y el cuchillo
+D 0xBFC0 0xBFF0 pasos De lado, de alto, y al cambiar de sala
+D 0xBFF0 0xC000 relleno Ceros y un FFh
+B 0x8010 ===== EL JUEGO, DE PRINCIPIO A FIN =====
+L 0x8010 inicio
+C 0x8013 un JP en el gancho de la interrupcion
+C 0x8019 el gancho: a donde salta
+C 0x8020 las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+C 0x8023 las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+C 0x8026 las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+C 0x8028 4 KB de variables a cero
+C 0x802B 4095 bytes
+C 0x802D en los dibujos de los caracteres, tercio 1
+C 0x8031 HL bytes con A, desde DE
+C 0x8034 el record, seis ceros
+C 0x8036 el record, en cifras
+C 0x8039 B caracteres "0" desde HL
+C 0x803C del chip de video
+C 0x803F los tres tercios
+C 0x8045 veinte fichas
+C 0x8047 las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+C 0x804B las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x8051 Cada cosa dice cual va detras
+C 0x8054 las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+C 0x8057 por que cosa se empieza a pintar: cambia cuando se juntan, para que no desaparezca siempre la misma
+C 0x805A los letreros, unos segundos
+L 0x805D menu_y_partida
+C 0x805D las veinte fichas
+C 0x8060 y espera una tecla
+C 0x8063 Del 1 al 6; desde el 4, a dos jugadores
+C 0x8066 cinco maestros, 60 enemigos
+C 0x8069 los de los dos, y el record
+C 0x806C Apunta lo del que jugaba, y ensena de quien es el turno
+L 0x806F empieza_la_fase
+C 0x8071 lo que falta para mirar la palanca
+C 0x8074 los pasos de la muerte
+C 0x8079 lo que falta para que salga otro enemigo
+C 0x807E que sala se ve, de 1 a 4
+C 0x8081 los pasos que faltan para cambiar de sala
+C 0x8086 lo que falta para mover a los enemigos
+C 0x808B 1, no hay estrella volando
+C 0x808E el letrero que parpadea de arriba
+C 0x8091 1, quedan enemigos por tumbar
+C 0x8094 por donde sale el siguiente enemigo, de 1 a 5
+C 0x8097 por donde sale el siguiente enemigo, de 1 a 5
+C 0x8099 1, el maestro anda de lado
+C 0x809F 16 bytes
+C 0x80A2 lo que falta para recoger el golpe
+C 0x80A5 1, el primer enemigo esta saliendo
+C 0x80A8 1, el segundo enemigo esta saliendo
+C 0x80AB la voz A
+C 0x80AE la voz B
+C 0x80B1 la voz C
+C 0x80B4 1, ya ha sonado la musica de empezar
+C 0x80B7 0, el segundo enemigo espera para salir
+C 0x80BA 0, el segundo enemigo espera para salir
+C 0x80BC 1, al pegar se echa atras
+C 0x80C2 4 bytes
+C 0x80C6 el letrero que parpadea de arriba
+C 0x80C9 el otro letrero que parpadea
+C 0x80CE lo que falta para mirar los botones
+C 0x80D3 lo que falta para que salga un cuchillo
+C 0x80D8 lo que espera el primero
+C 0x80DD lo que falta para quitar un segundo
+C 0x80E0 128 cuadros de respiro al acabar
+C 0x80E2 lo que espera el segundo
+C 0x80E5 lo que falta para el siguiente paso de la muerte
+C 0x80E8 lo que queda de la pausa al acabar una fase
+C 0x80ED la columna del maestro
+C 0x80F0 volumen a cero
+C 0x80F6 HL, las dos seguidas
+C 0x80F9 A los cuatro sprites del maestro
+C 0x80FC a los cuatro sprites del maestro
+C 0x80FF las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x8106 B veces, desde HL: un dato de cada ficha
+C 0x810C Siguiendo la cadena
+C 0x810F los enemigos que le faltan al primero, y lo de las vasijas
+C 0x8115 hasta el siguiente
+L 0x8118 vuelta_del_juego Una por cuadro
+C 0x8118 el bit 0, ha pasado un cuadro
+L 0x811B espera_al_cuadro
+C 0x811B el bit 0, ha pasado un cuadro
+C 0x811F hasta el siguiente
+C 0x8122 el estado del chip de video en ese cuadro
+C 0x8125 El quinto sprite de la linea, segun el chip
+C 0x8128 ESC, pausa; CTRL y STOP, al menu
+C 0x812B 1, en marcha; 0, en pausa
+C 0x8132 el letrero que parpadea de arriba
+C 0x8143 1, le toca al segundo
+C 0x8147 El "1" o el "2" del que juega
+L 0x814C parpadea_el_letrero El "1" o el "2" del que juega
+C 0x814C B caracteres
+C 0x814F 1, ya ha sonado la musica de empezar
+C 0x8156 1, la partida sigue
+C 0x815D 1, el maestro sigue vivo
+C 0x8162 Con un aro, subiendo hasta arriba
+C 0x816C lo que queda de la pausa al acabar una fase
+C 0x8173 uno cada 32 cuadros; a cero, muere
+C 0x8176 segun la dificultad
+C 0x8179 cada seis cuadros
+C 0x817C las que ya han durado bastante
+C 0x817F Desde el nivel 2; cruza la pantalla de lado a lado
+C 0x8182 segun la dificultad
+C 0x8185 Cada diez mil puntos, hasta siete
+C 0x8188 un pitido
+C 0x818B Cero, la de las vasijas
+C 0x8190 En el nivel 3; la tira el segundo enemigo
+L 0x8198 fase_de_las_vasijas
+C 0x8198 Cinco cuadros por paso, y cinco pasos
+C 0x819B si el maestro esta encima
+C 0x819E Tras la tercera vasija si la columna del maestro acaba en 0Ch o mas; si no, tras la sexta. Sale donde estaba la ultima
+C 0x81A1 Si esta justo en el hueco de la llave
+C 0x81A4 Cada cierto tiempo, todos los enemigos que falten a la vez
+C 0x81A7 En el nivel 3, el trozo da vueltas por la pantalla
+L 0x81AA fin_de_la_vuelta
+C 0x81AA cuando acaba la cuenta
+C 0x81AD El chip solo ensena cuatro sprites por linea
+L 0x81B0 fase_acabada
+C 0x81B0 Ni un enemigo y, ademas, la llave entera o el final de las salas
+L 0x81B5 le_toca_morir
+C 0x81B5 la voz A
+C 0x81BB Apunta lo del que jugaba, y ensena de quien es el turno
+L 0x81C1 musica_y_record
+C 0x81C4 Hasta que no acaba la de empezar, no se mueve nada
+L 0x81CA en_pausa
+C 0x81CA Siguiendo la cadena
+C 0x81CD Una por cuadro
+L 0x81D0 borra_el_aviso_del_cuadro hasta el siguiente
+C 0x81D1 el bit 0, ha pasado un cuadro
+C 0x81D4 el bit 0, ha pasado un cuadro
+L 0x81D8 interrupcion
+C 0x81DB el estado del chip de video en ese cuadro
+C 0x81DE el bit 0, ha pasado un cuadro
+C 0x81E1 el bit 0, ha pasado un cuadro
+L 0x81E4 mira_si_acaba_la_musica Hasta que no acaba la de empezar, no se mueve nada
+C 0x81E4 la voz A
+C 0x81EB 1, ya ha sonado la musica de empezar
+L 0x81EF calla_las_tres_voces volumen a cero
+L 0x81F3 otra_voz
+C 0x81F4 el registro del volumen de esa voz
+C 0x81F7 la que toque
+L 0x81FF mira_las_teclas_de_mando ESC, pausa; CTRL y STOP, al menu
+C 0x8201 la fila C
+C 0x8204 STOP
+C 0x820A la fila C
+C 0x820D CTRL
+C 0x8212 volumen a cero
+L 0x8218 mira_la_pausa
+C 0x8218 ESC
+C 0x821C 1, se ha soltado la tecla de pausa
+C 0x8222 1, se ha soltado la tecla de pausa
+C 0x8225 1, en marcha; 0, en pausa
+L 0x822E sigue
+L 0x8230 apunta_la_pausa
+C 0x8230 1, en marcha; 0, en pausa
+L 0x8234 se_ha_soltado
+C 0x8236 1, se ha soltado la tecla de pausa
+L 0x823A presentacion los letreros, unos segundos
+C 0x823A toda en negro
+C 0x8240 HL: cuantos, y cada uno con su sitio y su largo
+C 0x8243 fila 22, columna 6
+C 0x824B fila 4, columna 22
+C 0x8256 HL vueltas de 255
+L 0x825A menu y espera una tecla
+C 0x825A toda en negro
+C 0x825F A, el color
+C 0x8265 HL: cuantos, y cada uno con su sitio y su largo
+C 0x826B HL vueltas de 255
+L 0x826F colores_de_las_letras A, el color
+C 0x826F los colores de los caracteres, tercio 1
+C 0x8274 B veces A, desde HL
+L 0x8278 pone_ceros B caracteres "0" desde HL
+L 0x8279 pone_ceros_p1
+L 0x827F elige_el_nivel Del 1 al 6; desde el 4, a dos jugadores
+C 0x827F el nivel elegido, de 1 a 3
+L 0x8283 otra_mirada_al_teclado
+C 0x8285 la fila C
+C 0x828A el nivel elegido, de 1 a 3
+L 0x828E otra_tecla_del_1_al_6
+C 0x828E el nivel elegido, de 1 a 3
+C 0x8290 entre 2
+L 0x82A0 otra_tecla_del_1_al_6_p1
+L 0x82A7 apunta_el_nivel
+C 0x82A7 el nivel elegido, de 1 a 3
+C 0x82AF lo del jugador: 2, sigue
+C 0x82B3 lo del jugador: 1, ha perdido
+L 0x82B9 dos_jugadores
+C 0x82B9 el nivel del segundo jugador
+C 0x82BC lo del jugador: 2, sigue
+C 0x82C0 lo del jugador: 1, juegan dos
+C 0x82C4 lo del jugador: 1, ha perdido
+C 0x82C9 para dos jugadores
+L 0x82CD prepara_el_nivel
+C 0x82CD el nivel del primer jugador
+L 0x82E1 prepara_el_nivel_p1
+C 0x82E1 el nivel elegido, de 1 a 3
+L 0x82F0 prepara_el_nivel_p2
+C 0x82F1 la fase del primero, para la dificultad
+C 0x82F4 la fase del segundo, para la dificultad
+L 0x82F8 pregunta_cuantas_palancas para dos jugadores
+C 0x82F8 toda en negro
+C 0x82FE HL: cuantos, y cada uno con su sitio y su largo
+L 0x8301 espera_el_1_o_el_2
+C 0x8303 la fila C
+C 0x8306 el 1
+C 0x830A el 2
+L 0x8310 una_para_los_dos
+C 0x8310 el muro numero 1
+L 0x8314 una_cada_uno
+L 0x8315 una_cada_uno_p1
+C 0x8315 1, una sola palanca para los dos
+L 0x8319 pone_el_marcador_a_cero cinco maestros, 60 enemigos
+C 0x8319 el muro numero 48
+C 0x831B los enemigos que le faltan al primero, y lo de las vasijas
+C 0x831E los enemigos que le faltan al segundo, y lo de las vasijas
+C 0x8321 60 enemigos, primera cifra
+C 0x8323 los enemigos que le faltan al primero, y lo de las vasijas
+C 0x8326 los enemigos que le faltan al segundo, y lo de las vasijas
+C 0x8329 cinco maestros
+C 0x832B los enemigos que le faltan al primero, y lo de las vasijas
+C 0x832E los enemigos que le faltan al segundo, y lo de las vasijas
+C 0x8331 el nivel elegido, de 1 a 3
+C 0x833D lo del jugador: sus enemigos, decenas
+C 0x8341 lo del jugador: sus enemigos, unidades
+C 0x8355 el muro numero 19
+C 0x8357 A, el color
+C 0x835C los puntos de los dos jugadores, en cifras
+C 0x835F B caracteres "0" desde HL
+L 0x8363 donde_van_sus_puntos DE, segun a quien le toque
+C 0x8366 1, le toca al segundo
+L 0x836F mira_si_acaba_la_fase Ni un enemigo y, ademas, la llave entera o el final de las salas
+C 0x8371 los enemigos que faltan, leidos del marcador
+L 0x8374 mira_si_acaba_la_fase_p1
+C 0x8374 el que hay en HL, en la pantalla
+C 0x8377 ¿un cero?
+C 0x837D el otro letrero que parpadea
+C 0x838E B caracteres
+C 0x8392 0, ya no queda nadie por tumbar: los que caigan de mas valen 80
+C 0x8395 Cero, la de las vasijas
+C 0x839A que trozo de llave toca: 20h, 21h o 22h; 23h, ya estan los tres
+C 0x839D ¿ya estan los tres trozos?
+L 0x83A2 mira_si_acaba_la_fase_p2
+C 0x83A2 0, ha llegado al final de las salas
+C 0x83A7 lo que queda de la pausa al acabar una fase
+C 0x83AA lo que queda de la pausa al acabar una fase
+L 0x83AC fase_terminada
+C 0x83AC DE, segun a quien le toque
+C 0x83AF 1 en la cifra 4
+C 0x83B2 E, cuantos; C, en que cifra; se suman sobre la propia pantalla
+C 0x83B5 Siguiendo la cadena
+C 0x83B8 1, el maestro sigue vivo
+C 0x83BE 1, la partida sigue
+C 0x83C4 HL, las dos seguidas
+L 0x83C8 quita_un_maestro
+C 0x83CE Tambien sobre la pantalla
+L 0x83D3 mueve_a_los_enemigos_a_su_ritmo segun la dificultad
+C 0x83D3 lo que falta para mover a los enemigos
+C 0x83D6 lo que falta para mover a los enemigos
+C 0x83D8 cada cuanto se mueven los enemigos
+C 0x83DB lo que falta para mover a los enemigos
+C 0x83DC enemigos
+L 0x83E0 trae_a_otro_enemigo si no viene ya uno
+C 0x83E0 1, hay uno saliendo
+C 0x83E5 lo que falta para que salga otro enemigo
+C 0x83E8 lo que falta para que salga otro enemigo
+C 0x83EA Cinco pasos, cada vez mas grande
+C 0x83ED el muro numero 16
+C 0x83EF lo que falta para que salga otro enemigo
+L 0x83F3 recoge_el_golpe cuando acaba la cuenta
+C 0x83F3 lo que falta para recoger el golpe
+C 0x83F9 lo que falta para recoger el golpe
+C 0x83FD la de antes de pegar
+L 0x8401 mira_la_palanca_a_su_ritmo segun la dificultad
+C 0x8401 lo que falta para mirar la palanca
+C 0x8404 lo que falta para mirar la palanca
+C 0x8405 lo que falta para mirar la palanca
+C 0x8406 a mitad de la cuenta mira solo arriba y abajo
+C 0x840E cada cuanto se mira la palanca
+C 0x8411 lo que falta para mirar la palanca
+L 0x8416 mira_la_palanca_a_su_ritmo_p1
+L 0x8418 mira_la_palanca_a_su_ritmo_p2
+C 0x8418 De la 1 o la 2; si esta suelta, los cursores
+L 0x841C mira_los_botones_a_su_ritmo cada seis cuadros
+C 0x841C lo que falta para mirar los botones
+C 0x841F lo que falta para mirar los botones
+C 0x8421 el boton de la palanca o el espacio
+C 0x8424 el segundo boton o GRAPH
+C 0x8429 lo que falta para mirar los botones
+L 0x842D mira_si_sale_otro_enemigo
+C 0x842D si no viene ya uno
+C 0x8432 0, el primer enemigo espera para salir
+C 0x8435 lo que espera el primero
+C 0x8438 1, no hay primer enemigo
+C 0x843C HL, la espera; DE, si ya ha salido; IX, su marca
+C 0x8441 0, el segundo enemigo espera para salir
+C 0x8444 lo que espera el segundo
+C 0x8447 1, no hay segundo enemigo
+C 0x844B HL, la espera; DE, si ya ha salido; IX, su marca
+C 0x8450 1, no hay primer enemigo
+C 0x8453 si no esta llegando otro
+C 0x8458 1, no hay segundo enemigo
+C 0x845B si no esta llegando otro
+L 0x845F lee_la_palanca De la 1 o la 2; si esta suelta, los cursores
+C 0x8461 A, cual; con el bit 7, su boton
+C 0x8465 y a la sala
+C 0x8469 la fila C
+C 0x846C arriba
+C 0x8472 y a la sala
+L 0x8474 lee_la_palanca_p1
+C 0x8474 abajo
+C 0x847A y a la sala
+L 0x847C lee_la_palanca_p2
+C 0x847C izquierda
+C 0x8482 y a la sala
+L 0x8484 lee_la_palanca_p3
+C 0x8484 derecha
+L 0x8489 mueve_al_maestro y a la sala
+C 0x8489 la direccion apretada, de 1 a 8
+C 0x848C lo que falta para recoger el golpe
+C 0x8491 la direccion apretada, de 1 a 8
+C 0x8494 ¿arriba?
+C 0x8499 ¿abajo?
+C 0x84A1 la direccion apretada, de 1 a 8
+C 0x84A4 ¿a la izquierda?
+C 0x84A9 ¿a la derecha?
+C 0x84AE la voz A
+L 0x84BC mueve_al_maestro_p1
+C 0x84BE el registro del volumen de esa voz
+C 0x84C1 la que toque
+L 0x84C5 cuenta_para_salir HL, la espera; DE, si ya ha salido; IX, su marca
+C 0x84CF 255 cuadros de espera
+L 0x84D3 cuenta_para_salir_p1
+C 0x84D3 128
+L 0x84D5 cuenta_para_salir_p2
+C 0x84D8 1, hay uno saliendo
+C 0x84DF 1, hay uno saliendo
+C 0x84E7 cual sale ahora: el primero o el segundo
+L 0x84EB cuenta_para_salir_p3
+C 0x84EB 1, escondido
+L 0x84F0 le_toca_salir si no esta llegando otro
+C 0x84F3 1, hay uno saliendo
+C 0x84F9 1, hay uno saliendo
+C 0x8502 cual sale ahora: el primero o el segundo
+B 0x8506 ===== LAS VASIJAS Y LA LLAVE =====
+L 0x8506 monta_la_fase_de_las_vasijas paredes, vasijas, llave y barra
+C 0x8506 de ladrillo, a los lados
+C 0x8509 cuantas vasijas hay en cada una de las cuatro franjas: 7, y una mas cada vez, hasta 15
+C 0x8511 donde estan las vasijas de esta fase
+C 0x8515 De una en una, de dos colores
+C 0x8518 fila 0, columna 0
+C 0x851B donde va la llave: direccion en la pantalla, linea y columna
+C 0x8524 de B caracteres cada uno
+C 0x8527 todo a cero
+L 0x852A monta_la_fase_de_las_vasijas_p1
+C 0x852A a 999
+C 0x852F DE, los caracteres
+C 0x8532 las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x8536 el sprite 2: su color
+C 0x853A el sprite 4: su color
+C 0x853E su color
+C 0x8542 el sprite 3: su color
+C 0x8548 la linea del maestro
+C 0x854C 1, la fase de las salas; 0, la de las vasijas
+L 0x8550 nada_roto todo a cero
+C 0x8551 para pintar las vasijas de dos colores
+C 0x8554 la vasija que se rompe: el paso, lo que falta y donde esta
+C 0x8557 1, el tercer enemigo esta saliendo
+C 0x855A las vasijas rotas
+C 0x855F 1, no hay trozo de llave a la vista
+C 0x8562 el primer trozo
+C 0x8564 que trozo de llave toca: 20h, 21h o 22h; 23h, ya estan los tres
+C 0x856A lo que falta para que salgan mas enemigos de golpe
+L 0x856E rompe_la_vasija Cinco cuadros por paso, y cinco pasos
+C 0x856E la vasija que se rompe: el paso, lo que falta y donde esta
+C 0x8573 la vasija que se rompe: el paso, lo que falta y donde esta
+C 0x8577 la vasija que se rompe: lo que falta
+C 0x857B la vasija que se rompe: el paso
+C 0x8584 A, el dibujo
+L 0x8588 rompe_la_vasija_p1
+C 0x858E A, el dibujo
+L 0x8592 vasija_rota
+C 0x8592 la voz C
+C 0x8598 Si no suena otro mas importante
+C 0x859B las vasijas rotas
+C 0x859E las vasijas rotas
+C 0x859F la vasija que se rompe: el paso
+C 0x85A3 la vasija que se rompe: donde esta, parte baja
+C 0x85A6 la vasija que se rompe: donde esta, parte alta
+C 0x85A9 cuatro caracteres
+L 0x85AD siguiente_trozo_de_vasija A, el dibujo
+C 0x85AD la vasija que se rompe: el paso
+C 0x85B0 la vasija que se rompe: lo que falta
+C 0x85B4 la vasija que se rompe: donde esta, parte baja
+C 0x85B7 la vasija que se rompe: donde esta, parte alta
+L 0x85BA pinta_la_vasija HL, donde
+C 0x85BD 32 bytes
+C 0x85C1 A y el siguiente, uno al lado del otro
+L 0x85C5 a_que_altura_esta el enemigo A: si esta entre dos filas, no
+C 0x85C5 La de la cosa A
+C 0x85C8 su linea
+L 0x85D0 sale_un_trozo_de_llave Tras la tercera vasija si la columna del maestro acaba en 0Ch o mas; si no, tras la sexta. Sale donde estaba la ultima
+C 0x85D0 las vasijas rotas
+C 0x85D3 ¿tres rotas desde el ultimo trozo?
+C 0x85D8 1, no hay trozo de llave a la vista
+C 0x85DD la columna del maestro
+C 0x85E0 como cae entre dos caracteres
+C 0x85E7 las vasijas rotas
+C 0x85F0 las vasijas rotas
+L 0x85F4 pone_el_trozo
+C 0x85F4 que trozo de llave toca: 20h, 21h o 22h; 23h, ya estan los tres
+C 0x85F7 ¿ya estan los tres?
+C 0x85FA La de la cosa A
+C 0x85FD 1, escondido
+C 0x8601 donde se rompio la ultima: linea y columna
+C 0x8604 en el centro de donde estaba la vasija
+C 0x8606 su linea
+C 0x8609 donde se rompio la ultima: linea y columna
+C 0x860E le da tiempo al chip de video
+C 0x8610 su columna
+C 0x8613 1, lleva el trozo encima
+C 0x8617 1, no hay trozo de llave a la vista
+C 0x861A las vasijas rotas
+C 0x861D tanto si juega uno como si juegan dos
+C 0x8623 hacia donde se escapa el trozo
+C 0x8626 la columna del maestro
+C 0x8629 su columna
+L 0x8633 pone_el_trozo_p1
+L 0x8635 pone_el_trozo_p2
+L 0x8639 nivel_elegido_de_1_a_3 tanto si juega uno como si juegan dos
+C 0x8639 el nivel elegido, de 1 a 3
+L 0x863F salen_de_golpe Cada cierto tiempo, todos los enemigos que falten a la vez
+L 0x8642 salen_de_golpe_p1
+C 0x8643 La de la cosa A
+C 0x8646 1, escondido
+L 0x8651 salen_de_golpe_p2
+C 0x8651 lo que falta para que salgan mas enemigos de golpe
+C 0x8659 lo que falta para que salgan mas enemigos de golpe
+L 0x865D salen_de_golpe_p3
+C 0x865D 512 cuadros hasta la siguiente
+C 0x8660 lo que falta para que salgan mas enemigos de golpe
+C 0x8663 las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x8667 1, escondido
+C 0x866D 1, el primer enemigo esta saliendo
+C 0x8670 1, el primer enemigo esta saliendo
+L 0x8672 salen_de_golpe_p4
+C 0x8672 el segundo enemigo
+C 0x8674 La de la cosa A
+C 0x8677 1, escondido
+C 0x867D 1, el segundo enemigo esta saliendo
+C 0x8680 1, el segundo enemigo esta saliendo
+L 0x8682 salen_de_golpe_p5
+C 0x8682 fila 0, columna 0
+C 0x8685 donde va la llave: direccion en la pantalla, linea y columna
+C 0x868A el que hay en HL, en la pantalla
+C 0x8690 el tercer enemigo
+C 0x8692 La de la cosa A
+C 0x8695 1, escondido
+C 0x869A 1, el tercer enemigo esta saliendo
+C 0x869D 1, el tercer enemigo esta saliendo
+L 0x86A0 cambia_de_sala Hay tres dibujos, y se van turnando
+C 0x86A0 0, ha llegado al final de las salas
+C 0x86A5 los pasos de sala que faltan para gastar una raya
+C 0x86A8 los pasos de sala que faltan para gastar una raya
+C 0x86AA 1, el maestro anda de alto
+C 0x86AD que sala se ve, de 1 a 4
+C 0x86B0 ¿la primera?
+C 0x86B4 la primera
+L 0x86B9 cambia_de_sala_p1
+C 0x86BD la segunda
+L 0x86C2 cambia_de_sala_p2
+C 0x86C2 la tercera
+L 0x86C9 cambia_de_sala_p3
+C 0x86C9 que sala se ve, de 1 a 4
+L 0x86CD cambia_de_sala_p4
+C 0x86CD que sala se ve, de 1 a 4
+L 0x86D1 mira_el_boton_del_puno el boton de la palanca o el espacio
+C 0x86D3 A, cual; con el bit 7, su boton
+C 0x86D9 1, el boton del puno sigue apretado
+C 0x86E1 1, el boton del puno sigue apretado
+L 0x86E6 mira_el_boton_del_puno_p1
+C 0x86E7 1, el boton del puno sigue apretado
+L 0x86EA mira_el_boton_del_puno_p2
+C 0x86EC la fila C
+C 0x86F4 1, el espacio sigue apretado
+L 0x86F8 mira_el_boton_del_puno_p3
+C 0x86F8 1, el espacio sigue apretado
+C 0x86FF 1, el espacio sigue apretado
+L 0x8702 pega
+C 0x8702 1, se puede pegar
+C 0x8707 hacia donde mira el maestro: 0, a la derecha; 1, a la izquierda
+C 0x870D hacia la derecha
+L 0x8711 pega_p1
+L 0x8715 vuelve_a_su_postura la de antes de pegar
+C 0x8715 el maestro
+C 0x8717 La de la cosa A
+C 0x871A lo que falta para recoger el golpe
+L 0x8723 vuelve_a_su_postura_p1
+C 0x872C el sprite 2: su columna
+C 0x872F su columna
+C 0x8734 1, se puede pegar
+L 0x8738 guarda_la_postura del maestro, y pone la de pegar
+C 0x8738 lo que falta para recoger el golpe
+C 0x873B doce cuadros con el brazo fuera
+C 0x873D para pasar una direccion de un registro a otro
+C 0x8741 para pasar una direccion de un registro a otro
+C 0x8745 la columna del maestro
+C 0x8748 su columna
+L 0x8750 guarda_la_postura_p1
+C 0x875B Cero, la de las vasijas
+C 0x8760 el sprite 3: su color
+L 0x8766 guarda_la_postura_p2
+C 0x8766 el sprite 3: su color
+L 0x876A guarda_la_postura_p3
+C 0x876B 1, se puede pegar
+C 0x876E para pasar una direccion de un registro a otro
+L 0x8775 guarda_la_postura_p4
+L 0x8777 guarda_la_postura_p5
+C 0x8777 cinco de los siete datos
+B 0x8781 ===== ANDAR =====
+L 0x8781 a_la_derecha
+C 0x8781 el maestro
+C 0x8783 La de la cosa A
+C 0x878A a ver si cabe
+C 0x8795 1, prueba por el otro lado
+C 0x8798 a ver si cabe
+L 0x879E a_la_derecha_p1
+C 0x87A0 1, lo que se mueve es de lado
+C 0x87A3 1, el maestro anda de lado
+L 0x87A9 cambia_de_postura
+C 0x87AC el paso de la zancada
+L 0x87AF cambia_de_postura_p1
+C 0x87B5 cuatro dibujos por postura
+L 0x87B9 cambia_de_postura_p2
+C 0x87BD el paso de la zancada
+L 0x87C3 cambia_de_postura_p3
+C 0x87C3 el paso de la zancada
+L 0x87C6 cambia_de_postura_p4
+C 0x87C6 1, lo que se mueve es de lado
+C 0x87CE la columna del maestro
+L 0x87D2 cambia_de_postura_p5
+C 0x87D2 su columna
+C 0x87D6 su dibujo
+C 0x87DD la siguiente
+C 0x87E4 la voz A
+L 0x87E9 cambia_de_postura_p6
+C 0x87EB la linea del maestro
+C 0x87F4 la linea del maestro
+C 0x87F7 16 puntos mas abajo
+C 0x8800 la voz A
+L 0x8803 suena_el_paso
+C 0x8803 Si no suena otro mas importante
+L 0x8807 suena_el_paso_p1
+C 0x8807 su linea
+C 0x880B su dibujo
+C 0x8812 la siguiente
+L 0x8817 prueba_a_la_derecha a ver si cabe
+C 0x8817 el paso de la zancada
+C 0x8822 la columna del maestro
+C 0x8825 4 puntos mas a la derecha
+L 0x8829 prueba_a_la_derecha_p1
+C 0x8829 la columna del maestro
+L 0x882E prueba_a_la_derecha_p2
+C 0x882E su columna
+C 0x8831 Cero, la de las vasijas
+C 0x8836 1, prueba por el otro lado
+C 0x883D 1, prueba por el otro lado
+C 0x8840 la linea del maestro
+L 0x8850 prueba_a_la_derecha_p3
+C 0x8850 la linea del maestro
+C 0x8853 16 puntos mas abajo
+C 0x8855 HL, la fila; A, la columna
+C 0x8858 C, a cero si no
+L 0x885D prueba_a_la_derecha_p4
+L 0x8860 prueba_a_la_derecha_p5
+C 0x8864 la columna del maestro
+C 0x8867 su columna
+L 0x886B prueba_a_la_derecha_p6
+C 0x886B su columna
+C 0x886E la columna del maestro
+C 0x8871 A los cuatro sprites del maestro
+L 0x8875 prueba_a_la_derecha_p7
+C 0x8875 el caracter de debajo
+L 0x8878 mira_si_cabe C, a cero si no
+C 0x8879 hacia donde mira el maestro: 0, a la derecha; 1, a la izquierda
+C 0x887C hacia donde mira el maestro: 0, a la derecha; 1, a la izquierda
+C 0x887E para pasar una direccion de un registro a otro
+C 0x8882 el de la fila HL, columna A, y el de al lado
+L 0x8886 a_la_izquierda
+C 0x8887 1, al pegar se echa atras
+C 0x8893 1, prueba por el otro lado
+L 0x889A a_la_izquierda_p1
+C 0x889C 1, lo que se mueve es de lado
+C 0x889F 1, el maestro anda de lado
+L 0x88A8 a_la_izquierda_p2
+C 0x88A8 el maestro
+C 0x88AA La de la cosa A
+L 0x88B5 prueba_a_la_izquierda
+C 0x88B5 la columna del maestro
+L 0x88BA prueba_a_la_izquierda_p1
+C 0x88BA ¿pegado a la pared?
+C 0x88C3 el paso de la zancada
+C 0x88CE la columna del maestro
+C 0x88D1 4 puntos mas a la izquierda
+L 0x88D5 prueba_a_la_izquierda_p2
+C 0x88D5 la columna del maestro
+C 0x88D8 6 puntos mas a la izquierda
+L 0x88DA prueba_a_la_izquierda_p3
+C 0x88DA su columna
+C 0x88DD Cero, la de las vasijas
+C 0x88E2 1, prueba por el otro lado
+C 0x88E9 1, prueba por el otro lado
+C 0x88EC la linea del maestro
+L 0x88FB prueba_a_la_izquierda_p4
+C 0x88FB la linea del maestro
+C 0x88FE 16 puntos mas abajo
+C 0x8900 HL, la fila; A, la columna
+C 0x8903 C, a cero si no
+L 0x8908 prueba_a_la_izquierda_p5
+L 0x890B prueba_a_la_izquierda_p6
+L 0x890F prueba_a_la_izquierda_p7
+C 0x890F la columna del maestro
+C 0x8912 su columna
+L 0x8916 prueba_a_la_izquierda_p8
+C 0x8916 1, al pegar se echa atras
+C 0x891C su columna
+C 0x891F la columna del maestro
+C 0x8922 A los cuatro sprites del maestro
+L 0x8926 que_hay_a_sus_pies el caracter de debajo
+C 0x8926 la linea del maestro
+C 0x8929 24 lineas mas abajo
+L 0x892B caracter_en_la_linea_A HL, la fila; A, la columna
+C 0x892C entre ocho: de puntos a caracteres
+C 0x8933 1, esta pegando
+L 0x893A caracter_en_la_linea_A_p1
+C 0x893A fila 0, columna 0
+C 0x893D una fila
+L 0x8940 caracter_en_la_linea_A_p2
+C 0x8943 su columna
+C 0x8946 entre 8
+L 0x894D caracter_en_la_linea_A_p3
+C 0x894D el caracter de debajo
+L 0x8950 mira_si_cabe_a_la_izquierda C, a cero si no
+C 0x8951 hacia donde mira el maestro: 0, a la derecha; 1, a la izquierda
+C 0x8954 hacia donde mira el maestro: 0, a la derecha; 1, a la izquierda
+C 0x8956 para pasar una direccion de un registro a otro
+L 0x895B mira_dos_caracteres el de la fila HL, columna A, y el de al lado
+C 0x895F el que hay en HL, en la pantalla
+C 0x8967 sin volver a decir donde
+L 0x896A mira_dos_caracteres_p1
+C 0x896B 1, esta pegando
+L 0x8977 con_la_lista_entera
+L 0x897B con_la_lista_entera_p1
+C 0x897B ¿es de los que no se pisan?
+C 0x8980 el fin de la lista
+L 0x8988 con_la_lista_entera_p2
+L 0x898B con_la_lista_entera_p3
+C 0x898B sin volver a decir donde
+C 0x898F 1, esta pegando
+L 0x899B con_la_lista_entera_p4
+L 0x899F con_la_lista_entera_p5
+C 0x89A2 el siguiente de la lista
+L 0x89AB con_la_lista_entera_p6
+L 0x89AE con_la_lista_entera_p7
+L 0x89B3 no_cabe
+L 0x89B6 no_cabe_p1
+C 0x89BB su columna
+C 0x89BE segun como caiga, el segundo caracter no estorba
+L 0x89CC no_cabe_p2
+C 0x89CC su columna
+L 0x89D9 no_cabe_p3
+C 0x89D9 para pasar una direccion de un registro a otro
+L 0x89DF hacia_arriba
+C 0x89DF el maestro
+C 0x89E1 La de la cosa A
+C 0x89E6 En las salas, no pasa de la linea 74h: a partir de ahi es la sala la que se mueve
+C 0x89EC a los cuatro sprites del maestro
+C 0x89F3 1, lo que se mueve es de lado
+L 0x89F9 prueba_hacia_arriba En las salas, no pasa de la linea 74h: a partir de ahi es la sala la que se mueve
+C 0x89F9 el paso de la zancada
+L 0x8A04 prueba_hacia_arriba_p1
+C 0x8A04 la linea del maestro
+L 0x8A09 prueba_hacia_arriba_p2
+C 0x8A09 la linea del maestro
+C 0x8A0C 4 puntos mas arriba
+L 0x8A0E prueba_hacia_arriba_p3
+C 0x8A0F Cero, la de las vasijas
+L 0x8A1B prueba_hacia_arriba_p4
+C 0x8A1C la linea de la puerta
+C 0x8A20 0, ha llegado al final de las salas
+C 0x8A27 la columna del maestro
+C 0x8A2A entre 2
+C 0x8A2D que sala se ve, de 1 a 4
+C 0x8A30 ¿la cuarta?
+L 0x8A3C prueba_hacia_arriba_p5
+C 0x8A3D solo por el hueco entre las columnas
+L 0x8A42 prueba_hacia_arriba_p6
+C 0x8A43 que sala se ve, de 1 a 4
+C 0x8A46 ¿la segunda?
+L 0x8A52 prueba_hacia_arriba_p7
+L 0x8A58 prueba_hacia_arriba_p8
+C 0x8A5F la voz A
+C 0x8A62 Si no suena otro mas importante
+C 0x8A65 los pasos que faltan para cambiar de sala
+C 0x8A68 un paso menos para cambiar de sala
+C 0x8A69 los pasos que faltan para cambiar de sala
+C 0x8A6E Hay tres dibujos, y se van turnando
+C 0x8A76 cada cuanto se mira la palanca
+L 0x8A79 prueba_hacia_arriba_p9
+C 0x8A79 segun lo deprisa que vaya la partida, mas pasos o menos
+L 0x8A82 prueba_hacia_arriba_p10
+C 0x8A83 los pasos que faltan para cambiar de sala
+L 0x8A86 prueba_hacia_arriba_p11
+L 0x8A8B sube
+C 0x8A8B su linea
+C 0x8A8E la linea del maestro
+C 0x8A93 1, va hacia arriba o hacia un lado libre
+C 0x8A96 los dos caracteres
+C 0x8A9E 1, el maestro anda de alto
+C 0x8AA1 la linea del maestro
+C 0x8AA4 4 puntos mas abajo
+C 0x8AA6 la linea del maestro
+C 0x8AA9 su linea
+L 0x8AAD no_puede_subir
+L 0x8AB0 mira_lo_que_pisa los dos caracteres
+C 0x8AB0 el caracter de debajo
+L 0x8AB3 mira_lo_que_pisa_p1
+C 0x8AB5 su columna
+L 0x8AC2 mira_lo_que_pisa_p2
+L 0x8AC3 mira_lo_que_pisa_p3
+C 0x8AC3 el que hay en HL, en la pantalla
+L 0x8AC9 mira_lo_que_pisa_p4
+C 0x8ACC el siguiente de la lista
+L 0x8AD6 mira_lo_que_pisa_p5
+C 0x8AD7 sin volver a decir donde
+L 0x8ADD mira_lo_que_pisa_p6
+C 0x8AE0 lo mismo, con el caracter de al lado
+L 0x8AEA mira_lo_que_pisa_p7
+L 0x8AEC mira_lo_que_pisa_p8
+C 0x8AEC 1, va hacia arriba o hacia un lado libre
+C 0x8AF2 su linea
+L 0x8AFD mira_lo_que_pisa_p9
+C 0x8B00 el paso de la zancada
+L 0x8B07 mira_lo_que_pisa_p10
+L 0x8B0A hacia_abajo
+C 0x8B0A el maestro
+C 0x8B0C La de la cosa A
+C 0x8B1B 1, lo que se mueve es de lado
+C 0x8B20 1, el maestro anda de alto
+L 0x8B26 prueba_hacia_abajo
+C 0x8B26 el paso de la zancada
+L 0x8B31 prueba_hacia_abajo_p1
+C 0x8B31 la linea del maestro
+C 0x8B34 la linea de antes
+L 0x8B39 prueba_hacia_abajo_p2
+C 0x8B3A la linea de antes
+C 0x8B3D la linea del maestro
+C 0x8B40 4 puntos mas abajo
+L 0x8B42 prueba_hacia_abajo_p3
+C 0x8B42 el borde de la pantalla
+L 0x8B49 prueba_hacia_abajo_p4
+C 0x8B49 la linea del maestro
+C 0x8B4C su linea
+C 0x8B4F Cero, la de las vasijas
+C 0x8B54 1, va hacia arriba o hacia un lado libre
+C 0x8B57 los dos caracteres
+C 0x8B5D la linea de antes
+C 0x8B62 la linea del maestro
+C 0x8B65 4 puntos mas arriba
+C 0x8B67 la linea del maestro
+C 0x8B6A su linea
+L 0x8B6E quita_la_cinta
+C 0x8B70 el sprite 3: su color
+C 0x8B74 el sprite 3: su color
+L 0x8B79 dibujos_del_golpe
+L 0x8B81 dibujos_del_golpe_p1
+C 0x8B86 el siguiente sprite, cuatro mas
+L 0x8B8B pone_la_linea A los cuatro sprites del maestro
+C 0x8B8B la linea del maestro
+C 0x8B8E su linea
+C 0x8B91 el sprite 2: su linea
+C 0x8B96 el sprite 3: su linea
+C 0x8B99 el sprite 4: su linea
+L 0x8B9D pone_la_columna a los cuatro sprites del maestro
+C 0x8B9D la columna del maestro
+C 0x8BA0 su columna
+C 0x8BA3 el sprite 2: su columna
+C 0x8BA6 el sprite 3: su columna
+C 0x8BA9 el sprite 4: su columna
+B 0x8BAD ===== LOS ENEMIGOS =====
+L 0x8BAD mueve_a_los_tres enemigos
+C 0x8BAD el primer enemigo
+C 0x8BAF a que enemigo le toca
+C 0x8BB2 La de la cosa A
+C 0x8BB5 1, escondido
+C 0x8BBB 1, el primer enemigo esta saliendo
+C 0x8BC1 Cero, la de las vasijas
+C 0x8BC6 ya ha llegado: coge el sitio del que venia
+L 0x8BCB mueve_a_los_tres_p1
+C 0x8BCB De una esquina o de la otra, segun donde este el maestro
+L 0x8BCE mueve_al_primero
+C 0x8BD0 hacia donde va el primero: 1, arriba; 2, abajo; 3, a la izquierda; 4, a la derecha
+C 0x8BD3 como rodea el primero un obstaculo
+C 0x8BD7 Por el lado que tenga mas lejos... y si no, rodea
+L 0x8BDA mira_al_segundo
+C 0x8BDA el segundo enemigo
+C 0x8BDC a que enemigo le toca
+C 0x8BDF La de la cosa A
+C 0x8BE2 1, escondido
+C 0x8BE8 1, el segundo enemigo esta saliendo
+C 0x8BEC Solo en la fase de las vasijas
+C 0x8BEE Cero, la de las vasijas
+C 0x8BF5 lo que falta para que el segundo tire una estrella
+C 0x8BF8 ya ha llegado: coge el sitio del que venia
+L 0x8BFD mira_al_segundo_p1
+C 0x8BFD De una esquina o de la otra, segun donde este el maestro
+L 0x8C00 mira_al_segundo_p2
+C 0x8C03 Solo en la fase de las vasijas
+L 0x8C05 mueve_al_segundo
+C 0x8C05 Cero, la de las vasijas
+C 0x8C0D Solo en la fase de las vasijas
+L 0x8C0F mueve_al_segundo_p1
+C 0x8C0F tanto si juega uno como si juegan dos
+C 0x8C16 lo que falta para que el segundo tire una estrella
+C 0x8C19 lo que falta para que el segundo tire una estrella
+C 0x8C1A Solo en la fase de las vasijas
+C 0x8C1F Solo en la fase de las vasijas
+L 0x8C21 mueve_al_segundo_p2
+L 0x8C24 mira_al_tercero Solo en la fase de las vasijas
+C 0x8C24 Cero, la de las vasijas
+C 0x8C28 el tercer enemigo
+C 0x8C2A a que enemigo le toca
+C 0x8C2D La de la cosa A
+C 0x8C30 1, escondido
+C 0x8C36 1, el tercer enemigo esta saliendo
+C 0x8C3B De una esquina o de la otra, segun donde este el maestro
+L 0x8C3E mueve_al_tercero
+C 0x8C40 hacia donde va el tercero
+C 0x8C43 como rodea el tercero un obstaculo
+C 0x8C47 Por el lado que tenga mas lejos... y si no, rodea
+L 0x8C4B se_para_a_tirar_la_estrella
+C 0x8C50 se pone verde oscuro para avisar
+C 0x8C54 el sprite 2: su color
+L 0x8C58 se_para_a_tirar_la_estrella_p1
+C 0x8C58 Cero, la de las vasijas
+L 0x8C61 se_para_a_tirar_la_estrella_p2
+L 0x8C63 se_para_a_tirar_la_estrella_p3
+C 0x8C63 hacia donde va el segundo
+C 0x8C66 como rodea el segundo un obstaculo
+C 0x8C6A Por el lado que tenga mas lejos... y si no, rodea
+L 0x8C6E sale_del_fondo ya ha llegado: coge el sitio del que venia
+C 0x8C70 el que llega
+C 0x8C72 la cosa A y la siguiente
+C 0x8C75 para pasar una direccion de un registro a otro
+C 0x8C79 para pasar una direccion de un registro a otro
+C 0x8C7F 1, escondido
+C 0x8C83 el sprite 2: 1, escondido
+C 0x8C8A su linea
+C 0x8C90 su columna
+C 0x8C96 el sprite 2: su linea
+C 0x8C9C el sprite 2: su columna
+C 0x8CA0 1, el primer enemigo esta saliendo
+C 0x8CA3 1, el segundo enemigo esta saliendo
+L 0x8CA7 sale_por_debajo De una esquina o de la otra, segun donde este el maestro
+C 0x8CA7 1, escondido
+C 0x8CAB el sprite 2: 1, escondido
+C 0x8CAF la linea del maestro
+C 0x8CB2 entre 2
+L 0x8CBD sale_por_debajo_p1
+L 0x8CBF sale_por_debajo_p2
+C 0x8CC1 a que enemigo le toca
+C 0x8CC4 ¿el primero?
+C 0x8CC8 ¿el segundo?
+L 0x8CD2 sale_por_debajo_p3
+L 0x8CD6 sale_por_debajo_p4
+C 0x8CD6 su linea
+C 0x8CDC el sprite 2: su linea
+C 0x8CDF su columna
+C 0x8CE2 el sprite 2: su columna
+L 0x8CE6 va_hacia_el_maestro Por el lado que tenga mas lejos... y si no, rodea
+C 0x8CE7 ¿ya lleva bastante con ese rumbo?
+C 0x8CEC lo que falta para pensar otra vez
+C 0x8CF2 como lo rodea: lo que le faltaba
+L 0x8CFD va_hacia_el_maestro_p1
+C 0x8CFD hacia donde va el enemigo que se mira
+C 0x8D00 si iba de lado, ahora de alto
+C 0x8D05 el maestro que el enemigo
+C 0x8D0B la mitad de lo que le falta
+L 0x8D12 va_hacia_el_maestro_p2
+C 0x8D13 su linea
+C 0x8D16 entre 2
+C 0x8D18 la mitad de lo que le falta
+L 0x8D1F va_hacia_el_maestro_p3
+C 0x8D1F el maestro que el enemigo
+C 0x8D25 la mitad de lo que le falta
+L 0x8D2C va_hacia_el_maestro_p4
+C 0x8D2D su columna
+C 0x8D30 entre 2
+C 0x8D32 la mitad de lo que le falta
+L 0x8D37 apunta_el_rumbo
+C 0x8D37 lo que falta para pensar otra vez
+C 0x8D3A como lo rodea: lo que lleva con ese rumbo
+C 0x8D3E como lo rodea: que obstaculo es
+C 0x8D42 como lo rodea: 1, ya ha probado un lado
+C 0x8D46 como lo rodea: lo que le faltaba
+C 0x8D4B hacia donde va el enemigo que se mira
+C 0x8D4E segun su rumbo
+L 0x8D50 sigue_ese_rumbo
+C 0x8D50 lo que falta para pensar otra vez
+C 0x8D53 como lo rodea: lo que lleva con ese rumbo
+L 0x8D56 anda_el_enemigo segun su rumbo
+C 0x8D56 el rumbo de este enemigo
+L 0x8D69 esta_mas_arriba_o_mas_abajo el maestro que el enemigo
+C 0x8D69 la linea del maestro
+C 0x8D6C entre 2
+C 0x8D6E su linea
+C 0x8D71 entre 2
+L 0x8D75 esta_a_la_izquierda_o_a_la_derecha el maestro que el enemigo
+C 0x8D75 la columna del maestro
+C 0x8D78 entre 2
+C 0x8D7A su columna
+C 0x8D7D entre 2
+L 0x8D81 cuantos_pasos la mitad de lo que le falta
+C 0x8D82 no va derecho: a mitad de camino lo piensa otra vez
+L 0x8D86 enemigo_a_la_derecha
+C 0x8D87 el enemigo va: 0, a la derecha; 1, a la izquierda
+C 0x8D8C hacia donde va ese enemigo
+C 0x8D8F su columna
+C 0x8D92 4 puntos mas a la derecha
+C 0x8D94 su columna
+L 0x8D99 enemigo_a_la_izquierda
+C 0x8D9B el enemigo va: 0, a la derecha; 1, a la izquierda
+C 0x8DA0 hacia donde va ese enemigo
+C 0x8DA3 su columna
+C 0x8DA6 4 puntos mas a la izquierda
+C 0x8DA8 su columna
+L 0x8DAB mira_si_cabe_el_enemigo
+C 0x8DAB a ver si cabe
+C 0x8DB6 1, prueba por el otro lado
+C 0x8DB9 a ver si cabe
+C 0x8DC0 el enemigo va: 0, a la derecha; 1, a la izquierda
+C 0x8DC6 empieza a rodear
+C 0x8DC9 su columna
+C 0x8DCC 4 puntos mas a la izquierda
+C 0x8DCE su columna
+L 0x8DD2 mira_si_cabe_el_enemigo_p1
+C 0x8DD2 su columna
+C 0x8DD5 4 puntos mas a la derecha
+C 0x8DD7 su columna
+C 0x8DDA empieza a rodear
+L 0x8DDE pinta_el_paso_del_enemigo
+C 0x8DE4 a los tres enemigos
+L 0x8DE8 su_memoria_para_rodear
+C 0x8DE8 hacia donde va el primero: 1, arriba; 2, abajo; 3, a la izquierda; 4, a la derecha
+C 0x8DEB como rodea el primero un obstaculo
+C 0x8DEF a que enemigo le toca
+L 0x8DF5 su_memoria_para_rodear_p1
+C 0x8DFA el siguiente: cuatro bytes mas alla
+L 0x8E02 prueba_el_enemigo a ver si cabe
+C 0x8E02 el enemigo va: 0, a la derecha; 1, a la izquierda
+C 0x8E05 para pasar una direccion de un registro a otro
+C 0x8E08 Cero, la de las vasijas
+C 0x8E0D 1, prueba por el otro lado
+C 0x8E14 1, prueba por el otro lado
+C 0x8E17 su linea
+L 0x8E25 prueba_el_enemigo_p1
+C 0x8E25 su linea
+C 0x8E28 16 puntos mas abajo
+L 0x8E2C prueba_el_enemigo_p2
+C 0x8E2C su linea
+C 0x8E2F 24 puntos mas abajo
+L 0x8E31 prueba_el_enemigo_p3
+C 0x8E31 HL, la fila; A, la columna
+C 0x8E35 para pasar una direccion de un registro a otro
+L 0x8E41 prueba_el_enemigo_p4
+L 0x8E42 prueba_el_enemigo_p5
+C 0x8E42 el de la fila HL, columna A, y el de al lado
+L 0x8E46 sube_el_dibujo_del_enemigo
+C 0x8E47 el paso de la zancada
+L 0x8E54 sube_el_dibujo_del_enemigo_p1
+L 0x8E5E sube_el_dibujo_del_enemigo_p2
+C 0x8E5E el paso de la zancada
+L 0x8E64 sube_el_dibujo_del_enemigo_p3
+L 0x8E68 sube_el_dibujo_del_enemigo_p4
+C 0x8E68 el enemigo va: 0, a la derecha; 1, a la izquierda
+C 0x8E6E el sprite 2: su columna
+C 0x8E71 4 puntos mas a la izquierda
+L 0x8E75 sube_el_dibujo_del_enemigo_p5
+C 0x8E75 el sprite 2: su columna
+C 0x8E78 4 puntos mas a la derecha
+L 0x8E7A sube_el_dibujo_del_enemigo_p6
+C 0x8E7A su columna
+C 0x8E7D el sprite 2: su columna
+C 0x8E80 el paso de la zancada
+C 0x8E84 el enemigo va: 0, a la derecha; 1, a la izquierda
+C 0x8E8D DE, segun cual sea
+C 0x8E90 HL, el dibujo; DE, a donde
+L 0x8E94 sube_el_dibujo_del_enemigo_p7
+C 0x8E95 para pasar una direccion de un registro a otro
+C 0x8E98 para pasar una direccion de un registro a otro
+C 0x8E9C el dibujo del sprite 26
+C 0x8E9F segun cual sea
+C 0x8EA4 mirando a la izquierda
+L 0x8EA8 su_sitio_en_los_sprites segun cual sea
+C 0x8EA8 a que enemigo le toca
+C 0x8EAB ¿el primero?
+C 0x8EAF ¿el segundo?
+L 0x8EB8 su_sitio_en_los_sprites_p1
+L 0x8EBB su_sitio_en_los_sprites_p2
+L 0x8EBE enemigo_hacia_arriba
+C 0x8EBE Cero, la de las vasijas
+C 0x8EC3 su linea
+L 0x8ECC enemigo_hacia_arriba_p1
+C 0x8ECC su linea
+L 0x8ED3 enemigo_hacia_arriba_p2
+C 0x8ED3 su linea
+C 0x8ED6 4 puntos mas arriba
+C 0x8ED8 su linea
+C 0x8EDD 1, va hacia arriba o hacia un lado libre
+C 0x8EE2 su linea
+C 0x8EE5 24 puntos mas abajo
+C 0x8EE7 HL, la fila; A, la columna
+C 0x8EED su linea
+C 0x8EF0 4 puntos mas abajo
+C 0x8EF2 su linea
+L 0x8EF9 enemigo_hacia_arriba_p3
+C 0x8EF9 empieza a rodear
+L 0x8EFD enemigo_hacia_arriba_p4
+C 0x8F07 hacia donde va ese enemigo
+C 0x8F0A a los tres enemigos
+L 0x8F0E enemigo_hacia_abajo
+C 0x8F0E su linea
+C 0x8F15 Cero, la de las vasijas
+C 0x8F1B 1, va hacia arriba o hacia un lado libre
+C 0x8F20 su linea
+C 0x8F23 4 puntos mas abajo
+C 0x8F25 su linea
+C 0x8F28 su linea
+C 0x8F2B 24 puntos mas abajo
+C 0x8F2D HL, la fila; A, la columna
+C 0x8F33 su linea
+C 0x8F36 4 puntos mas arriba
+C 0x8F38 su linea
+L 0x8F3F enemigo_hacia_abajo_p1
+C 0x8F3F empieza a rodear
+L 0x8F43 enemigo_hacia_abajo_p2
+C 0x8F4D hacia donde va ese enemigo
+C 0x8F50 a los tres enemigos
+L 0x8F54 sube_el_dibujo_del_enemigo_2
+C 0x8F54 el paso de la zancada
+L 0x8F61 sube_el_dibujo_del_enemigo_2_p1
+L 0x8F6B sube_el_dibujo_del_enemigo_2_p2
+C 0x8F6B el paso de la zancada
+L 0x8F6F sube_el_dibujo_del_enemigo_2_p3
+C 0x8F73 el sprite 2: su linea
+C 0x8F76 4 puntos mas arriba
+L 0x8F7A sube_el_dibujo_del_enemigo_2_p4
+L 0x8F7E sube_el_dibujo_del_enemigo_2_p5
+C 0x8F82 el sprite 2: su linea
+C 0x8F85 4 puntos mas abajo
+L 0x8F87 sube_el_dibujo_del_enemigo_2_p6
+C 0x8F87 el sprite 2: su linea
+C 0x8F8C su linea
+L 0x8F8F sube_el_dibujo_del_enemigo_2_p7
+C 0x8F8F el paso de la zancada
+C 0x8F95 DE, segun cual sea
+C 0x8F98 HL, el dibujo; DE, a donde
+L 0x8F9C su_sitio_en_los_sprites_2 DE, segun cual sea
+C 0x8F9C a que enemigo le toca
+C 0x8F9F ¿el primero?
+C 0x8FA3 ¿el segundo?
+L 0x8FAC su_sitio_en_los_sprites_2_p1
+L 0x8FAF su_sitio_en_los_sprites_2_p2
+L 0x8FB4 esconde_dos_fichas la cosa A y la siguiente
+C 0x8FB4 La de la cosa A
+C 0x8FB9 las hace visibles
+L 0x8FBD llega_uno_desde_el_fondo Cinco pasos, cada vez mas grande
+L 0x8FC6 llega_uno_desde_el_fondo_p1
+C 0x8FC6 por donde sale el siguiente enemigo, de 1 a 5
+C 0x8FD1 un renglon de la pantalla
+L 0x8FD5 llega_uno_desde_el_fondo_p2
+C 0x8FD6 33 bytes: cuatro caracteres y cuantos son
+L 0x8FE0 llega_uno_desde_el_fondo_p3
+C 0x8FE0 C, el paso
+C 0x8FE3 por donde sale el siguiente enemigo, de 1 a 5
+C 0x8FE7 por donde sale el siguiente enemigo, de 1 a 5
+C 0x8FF0 1, hay uno saliendo
+C 0x8FF3 por donde sale el siguiente enemigo, de 1 a 5
+C 0x8FF6 cual sale ahora: el primero o el segundo
+C 0x8FFE 1, el primer enemigo esta saliendo
+C 0x9001 1, no hay primer enemigo
+L 0x9006 llega_uno_desde_el_fondo_p4
+C 0x9008 1, el segundo enemigo esta saliendo
+C 0x900B cual sale ahora: el primero o el segundo
+C 0x900E 1, no hay segundo enemigo
+L 0x9011 llega_uno_desde_el_fondo_p5
+C 0x9011 la voz C
+C 0x9017 Si no suena otro mas importante
+L 0x901B pone_al_que_llega C, el paso
+C 0x901B las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+L 0x902B pone_al_que_llega_p1
+C 0x902B el sprite 2: 1, escondido
+C 0x9034 el sprite 2: su linea
+C 0x903A el sprite 2: su columna
+L 0x903D pone_al_que_llega_p2
+C 0x903D 1, escondido
+C 0x9044 su linea
+C 0x904A su columna
+C 0x904D cual sale ahora: el primero o el segundo
+C 0x9053 las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+L 0x9058 pone_al_que_llega_p3
+C 0x9058 las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+L 0x905B pone_al_que_llega_p4
+C 0x905B su color
+C 0x905E el sprite 2: su color
+L 0x9064 sube_un_dibujo HL, el dibujo; DE, a donde
+C 0x9064 para pasar una direccion de un registro a otro
+C 0x9067 para pasar una direccion de un registro a otro
+C 0x906B de ocho bytes
+L 0x906F por_que_lado_llega
+C 0x906F la columna del maestro
+C 0x9072 entre 2
+C 0x9077 entre 2
+C 0x907D si el maestro esta cerca, sale por el otro lado
+L 0x9085 por_que_lado_llega_p1
+C 0x9088 el siguiente: cuatro bytes mas alla
+L 0x908E quita_las_nubes las que ya han durado bastante
+C 0x908E lo que queda de la nube de cada golpe
+L 0x9094 quita_las_nubes_p1
+C 0x9094 lo que queda de la nube de cada golpe
+C 0x9098 lo que queda de la nube de cada golpe
+C 0x909D La de la cosa A
+C 0x90A0 1, escondido
+L 0x90A5 quita_las_nubes_p2
+L 0x90AA pone_una_nube A, cual; B y C, donde; D, el color
+C 0x90AD La de la cosa A
+C 0x90B0 su linea
+C 0x90B3 su columna
+C 0x90B6 1, escondido
+C 0x90BB su color
+B 0x90BF ===== LA PANTALLA Y LAS FASES =====
+L 0x90BF pone_los_registros del chip de video
+L 0x90C6 pone_los_registros_p1
+C 0x90C7 1, escondido
+L 0x90D4 carga_los_caracteres los tres tercios
+C 0x90D4 en los dibujos de los caracteres, tercio 1
+C 0x90D7 los caracteres, en un tercio
+C 0x90DA en los dibujos de los caracteres, tercio 2
+C 0x90DD los caracteres, en un tercio
+C 0x90E0 en los dibujos de los caracteres, tercio 3
+C 0x90E3 los caracteres, en un tercio
+C 0x90E6 los colores de los caracteres, tercio 1
+C 0x90E9 en un tercio
+C 0x90EC los colores de los caracteres, tercio 2
+C 0x90EF en un tercio
+C 0x90F2 los colores de los caracteres, tercio 3
+C 0x90F5 en un tercio
+C 0x90F8 en los dibujos de los caracteres, tercio 1
+L 0x90FD carga_los_caracteres_p1
+C 0x90FF los 40 caracteres de las letras
+C 0x9108 de DE a la direccion HL
+L 0x9114 repite_un_byte B veces A, desde HL
+C 0x9114 HL, sin tocar A
+L 0x9117 repite_un_byte_p1
+C 0x9117 un byte a la pantalla, por el puerto
+L 0x911D carga_los_sprites
+C 0x9124 de ocho bytes
+C 0x912B el dibujo del sprite 0
+C 0x9130 mirando a la izquierda
+C 0x9133 el dibujo del sprite 38
+C 0x9141 Linea a linea: o es la de arriba repetida, o una nueva
+C 0x9144 el dibujo del sprite 30
+C 0x9152 Linea a linea: o es la de arriba repetida, o una nueva
+C 0x9155 el dibujo del sprite 58
+C 0x9163 Linea a linea: o es la de arriba repetida, o una nueva
+L 0x9167 pinta_el_marcador los dos renglones de arriba
+C 0x9167 fila 0, columna 0
+C 0x9175 Linea a linea: o es la de arriba repetida, o una nueva
+L 0x9179 pinta_la_sala_1 la primera
+L 0x917F pinta_la_sala_2 la segunda
+L 0x9185 pinta_la_sala_3 la tercera
+L 0x9189 pinta_la_sala_3_p1
+C 0x9189 fila 4, columna 0
+C 0x918C A partir de HL
+L 0x9190 pone_el_ritmo_sin_usar
+C 0x9192 lo que falta para mirar la palanca
+L 0x9196 que_fase_es Cero, la de las vasijas
+C 0x9196 1, la fase de las salas; 0, la de las vasijas
+L 0x919B le_dan_al_maestro solo la primera vez
+C 0x919B 1, ya le han dado al maestro
+C 0x91A0 Siguiendo la cadena
+C 0x91A4 1, el maestro sigue vivo
+C 0x91A9 1, ya le han dado al maestro
+C 0x91AC mientras cambia
+C 0x91B2 HL, las dos seguidas
+L 0x91B6 se_va_al_cielo Con un aro, subiendo hasta arriba
+C 0x91B6 1, el maestro sigue vivo
+C 0x91BB cuando acaba la cuenta
+C 0x91BE lo que falta para el siguiente paso de la muerte
+C 0x91C1 lo que falta para el siguiente paso de la muerte
+C 0x91C3 lo que falta para el siguiente paso de la muerte
+C 0x91C5 los enemigos, fuera
+C 0x91C7 las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+L 0x91CA se_va_al_cielo_p1
+C 0x91CA las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x91D2 los pasos de la muerte
+C 0x91D5 los pasos de la muerte
+C 0x91D7 los pasos de la muerte
+C 0x91DA las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x91DD las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x91E0 las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x91E3 las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x91E6 cuatro puntos mas arriba
+C 0x91E8 las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x91EB las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x91F0 las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x91F3 las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x91F8 las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x91FB ¿ya ha salido por arriba?
+C 0x91FE y le toca al otro, si juegan dos
+L 0x9204 esconde_todo las veinte fichas
+C 0x9204 las fichas, de siete bytes: escondida, linea, columna, dibujo, color, paso y cuenta
+C 0x920B B veces, desde HL: un dato de cada ficha
+C 0x920E Siguiendo la cadena
+L 0x9212 borra_la_pantalla toda en negro
+C 0x9212 registro 7 del chip de video
+C 0x9218 fila 0, columna 0
+L 0x9224 cambia_de_fase Apunta lo del que jugaba, y ensena de quien es el turno
+C 0x9224 las veinte fichas
+C 0x9227 los puntos, de la pantalla a la memoria
+C 0x922A lo que falta para recoger el golpe
+C 0x922E la de antes de pegar
+C 0x9231 toda en negro
+C 0x9234 fila 10, columna 8
+C 0x923C de DE a la direccion HL
+C 0x923F fila 10, columna 15
+C 0x9244 1, juegan dos
+C 0x924A 1, le toca al segundo
+L 0x9254 cambia_de_fase_p1
+L 0x9256 cambia_de_fase_p2
+C 0x9256 B veces A, desde HL
+C 0x9259 fila 13, columna 15
+C 0x925E 1, le toca al segundo
+C 0x9264 la fase del primer jugador, en dos cifras
+C 0x9268 1, el primer jugador sigue una partida a medias
+L 0x9270 cambia_de_fase_p3
+C 0x9270 la fase del segundo jugador, en dos cifras
+C 0x9274 1, el segundo jugador sigue una partida a medias
+L 0x927A cambia_de_fase_p4
+C 0x927A de DE a la direccion HL
+C 0x927D 1 en la cifra 1
+C 0x9283 E, cuantos; C, en que cifra; se suman sobre la propia pantalla
+L 0x9288 cambia_de_fase_p5
+C 0x9288 de DE a la direccion HL
+L 0x928B cambia_de_fase_p6
+C 0x928B fila 13, columna 15
+C 0x928E el que hay en HL, en la pantalla
+C 0x9294 sin volver a decir donde
+C 0x929B HL vueltas de 255
+C 0x929E registro 7 del chip de video
+C 0x92A4 los de los dos, y el record
+C 0x92A7 Las impares, salas; las pares, vasijas
+L 0x92AB guarda_el_marcador los puntos, de la pantalla a la memoria
+C 0x92AB mientras cambia
+C 0x92AE fila 0, columna 2
+C 0x92B3 los puntos de los dos jugadores, en cifras
+C 0x92B6 de la pantalla, que hace de memoria
+C 0x92B9 fila 2, columna 2
+C 0x92BE de la pantalla, que hace de memoria
+C 0x92C1 fila 0, columna 19
+C 0x92C6 de la pantalla, que hace de memoria
+L 0x92CA tapa_los_colores mientras cambia
+C 0x92CA los colores de los caracteres, tercio 1
+C 0x92CF los colores de la barra
+C 0x92D1 B veces A, desde HL
+C 0x92D4 los colores de los caracteres, tercio 1
+C 0x92DB B veces A, desde HL
+L 0x92DF pinta_los_puntos los de los dos, y el record
+C 0x92DF los dos renglones de arriba
+C 0x92E2 fila 0, columna 2
+C 0x92E5 los puntos de los dos jugadores, en cifras
+C 0x92EA de DE a la direccion HL
+C 0x92ED fila 2, columna 2
+C 0x92F2 de DE a la direccion HL
+L 0x92F5 pinta_los_puntos_p1
+C 0x92F5 fila 0, columna 19
+C 0x92FA de DE a la direccion HL
+L 0x92FE escribe_B_caracteres de DE a la direccion HL
+C 0x92FE HL, sin tocar A
+L 0x9301 escribe_B_caracteres_p1
+C 0x9302 un byte a la pantalla, por el puerto
+L 0x9309 monta_la_fase Las impares, salas; las pares, vasijas
+C 0x9309 1, juegan dos
+C 0x930F 1, le toca al segundo
+L 0x9315 monta_la_fase_p1
+C 0x9315 el nivel del primer jugador
+C 0x9318 el nivel elegido, de 1 a 3
+C 0x931B 1, el primer jugador sigue una partida a medias
+C 0x931E la fase del primer jugador, en dos cifras
+C 0x9321 ¿impar?
+C 0x9327 lo guardado del primer jugador en las salas
+C 0x932A 1, el primer jugador sigue una partida a medias
+C 0x932E el nivel del primer jugador
+C 0x9332 la fase del primero, para la dificultad
+C 0x9335 Cada cuatro fases
+C 0x9338 los enemigos que le faltan al primero, y lo de las vasijas
+L 0x933D monta_la_fase_p2
+C 0x933D sus vasijas rotas
+C 0x9341 los enemigos que le faltan al primero, y lo de las vasijas
+L 0x9351 monta_la_fase_p3
+C 0x9351 el nivel del primer jugador
+C 0x9355 la fase del primero, para la dificultad
+C 0x9358 Cada cuatro fases
+L 0x935E monta_la_fase_p4
+C 0x935E el nivel del segundo jugador
+C 0x9361 el nivel elegido, de 1 a 3
+C 0x9364 1, el segundo jugador sigue una partida a medias
+C 0x9367 la fase del segundo jugador, en dos cifras
+C 0x9370 lo guardado del segundo jugador en las salas
+C 0x9373 1, el segundo jugador sigue una partida a medias
+C 0x9377 el nivel del segundo jugador
+C 0x937B la fase del segundo, para la dificultad
+C 0x937E Cada cuatro fases
+C 0x9381 los enemigos que le faltan al segundo, y lo de las vasijas
+L 0x9384 monta_la_fase_p5
+C 0x9384 Salvo que empiece
+L 0x9389 monta_la_fase_p6
+C 0x938B los colores de los caracteres, tercio 1
+L 0x9391 monta_la_fase_p7
+C 0x9394 DE, los caracteres
+C 0x9397 la primera
+C 0x939A a 999
+C 0x939F 1, la fase de las salas; 0, la de las vasijas
+C 0x93A4 la linea del maestro
+C 0x93A7 el maestro
+C 0x93A9 La de la cosa A
+C 0x93AC el sprite 2: su color
+C 0x93B0 el sprite 4: su color
+L 0x93B7 monta_la_fase_p8
+C 0x93B7 sus vasijas rotas
+C 0x93BB los enemigos que le faltan al segundo, y lo de las vasijas
+C 0x93C5 los colores de los caracteres, tercio 1
+L 0x93C8 monta_la_fase_p9
+C 0x93C8 para pasar una direccion de un registro a otro
+C 0x93CB fila 4, columna 0
+C 0x93CE para guardar otra
+C 0x93D4 para pasar una direccion de un registro a otro
+C 0x93DB para pasar una direccion de un registro a otro
+C 0x93E1 1, escondido
+C 0x93E4 las vasijas rotas
+C 0x93E8 enemigos y maestros
+C 0x93F0 1, no hay trozo de llave a la vista
+C 0x93F3 5 bytes
+C 0x93F8 donde va la llave: direccion en la pantalla, linea y columna
+C 0x93FB 6 bytes
+C 0x93FD que trozo de llave toca: 20h, 21h o 22h; 23h, ya estan los tres
+C 0x9400 ¿ya estan los tres trozos?
+C 0x9406 La de la cosa A
+C 0x9409 para pasar una direccion de un registro a otro
+C 0x9411 3 bytes
+L 0x9413 monta_la_fase_p10
+L 0x9418 monta_la_fase_p11
+C 0x9418 el nivel del segundo jugador
+C 0x941C la fase del segundo, para la dificultad
+C 0x941F Cada cuatro fases
+L 0x9422 monta_la_fase_p12
+C 0x9423 fila 0, columna 11
+C 0x9428 de DE a la direccion HL
+C 0x9430 por la columna del maestro: es lo unico al azar
+C 0x9433 paredes, vasijas, llave y barra
+L 0x9438 monta_la_fase_p13
+C 0x943F Tambien sobre la pantalla
+L 0x9445 monta_la_fase_p14
+C 0x944A C, el color
+C 0x9452 C, el color
+C 0x9457 los golpes que le quedan al primero
+C 0x945A los golpes que le quedan al segundo
+C 0x945D los golpes que le quedan al tercero
+L 0x9461 escribe_lo_que_le_queda enemigos y maestros
+C 0x9461 detras de las dos cifras de la fase
+L 0x946E sube_la_dificultad Cada cuatro fases
+C 0x9472 dificultad
+L 0x9477 sube_la_dificultad_p1
+C 0x9477 ¿en que grupo de cuatro fases va?
+C 0x947D la siguiente velocidad
+L 0x9482 sube_la_dificultad_p2
+C 0x9488 la dificultad de verdad, de 1 a 3
+L 0x948E sube_la_dificultad_p3
+C 0x948F el nivel elegido, de 1 a 3
+C 0x9496 cada cuanto se mira la palanca
+C 0x949A cada cuanto se mueven los enemigos
+L 0x949E quita_dos_enemigos Salvo que empiece
+C 0x949F fila 0, columna 11
+C 0x94A4 de DE a la direccion HL
+L 0x94B5 quita_dos_enemigos_p1
+C 0x94B5 en la decena del marcador: cada fase, mas enemigos
+C 0x94BB E, cuantos; C, en que cifra; se suman sobre la propia pantalla
+C 0x94BF fila 0, columna 11
+C 0x94C2 el que hay en HL, en la pantalla
+C 0x94C7 sin volver a decir donde
+C 0x94D1 los colores de los caracteres, tercio 1
+C 0x94D8 B veces A, desde HL
+C 0x94DB barra llena
+C 0x94DE los pasos de sala que faltan para gastar una raya
+C 0x94E4 5 bytes
+L 0x94E7 quita_dos_enemigos_p2
+C 0x94E9 de DE a la direccion HL
+C 0x94EC enemigos y maestros
+C 0x94F1 los pasos de sala que faltan para gastar una raya
+C 0x94F7 9 bytes
+L 0x94FA quita_dos_enemigos_p3
+C 0x94FA fila 0, columna 11
+C 0x94FF de DE a la direccion HL
+L 0x9502 quita_dos_enemigos_p4
+C 0x9502 fila 2, columna 11
+C 0x9507 de DE a la direccion HL
+L 0x950B lee_B_caracteres de la pantalla, que hace de memoria
+L 0x950E lee_B_caracteres_p1
+C 0x950E sin volver a decir donde
+L 0x9516 guarda_la_pantalla La de quien deja de jugar, en la parte de la VRAM que no se ve
+C 0x9516 para guardar otra
+C 0x9519 fila 4, columna 0
+C 0x951C para pasar una direccion de un registro a otro
+L 0x951F guarda_la_pantalla_p1
+L 0x9522 guarda_la_pantalla_p2
+C 0x9522 para pasar una direccion de un registro a otro
+C 0x9525 un caracter de la pantalla
+C 0x9529 para pasar una direccion de un registro a otro
+C 0x952C para guardar otra
+C 0x952F HL, sin tocar A
+C 0x9532 a la parte que no se ve
+C 0x9536 para guardar otra
+L 0x953F elige_la_llave por la columna del maestro: es lo unico al azar
+C 0x9542 donde estan las vasijas de esta fase
+C 0x954A la columna del maestro
+C 0x954E la columna del maestro y lo que lleve la interrupcion... tres casos
+L 0x9553 elige_la_llave_p1
+C 0x9559 la siguiente de las tres
+L 0x955F elige_la_llave_p2
+C 0x955F donde va la llave: direccion en la pantalla, linea y columna
+L 0x9564 elige_la_llave_p3
+C 0x956A su linea
+C 0x9571 su linea
+L 0x9574 elige_la_llave_p4
+C 0x9574 su linea
+C 0x9577 cuantas vasijas hay en cada una de las cuatro franjas: 7, y una mas cada vez, hasta 15
+C 0x957A su linea
+L 0x957E pierde_un_maestro y le toca al otro, si juegan dos
+C 0x957E 1, juegan dos
+C 0x9584 1, le toca al segundo
+C 0x958B 1, le toca al segundo
+L 0x958E pierde_un_maestro_p1
+C 0x958E 1, el primer jugador ha perdido
+C 0x959E 1, el primer jugador ha perdido
+L 0x95A1 pierde_un_maestro_p2
+C 0x95A1 1, el segundo jugador ha perdido
+L 0x95AB pierde_un_maestro_p3
+C 0x95AB 1, el segundo jugador ha perdido
+C 0x95B3 1, le toca al segundo
+L 0x95B6 pierde_un_maestro_p4
+C 0x95B8 1, el primer jugador sigue una partida a medias
+C 0x95BB la fase del primer jugador, en dos cifras
+C 0x95C4 lo guardado del primer jugador en las salas
+L 0x95C9 pierde_un_maestro_p5
+C 0x95C9 en los dibujos de los caracteres, tercio 1
+C 0x95CC La de quien deja de jugar, en la parte de la VRAM que no se ve
+C 0x95CF en los dibujos de los caracteres, tercio 2
+C 0x95D2 para guardar otra
+C 0x95D8 las vasijas rotas
+C 0x95DB sus vasijas rotas
+C 0x95DE los enemigos que le faltan al primero, y lo de las vasijas
+L 0x95E3 pierde_un_maestro_p6
+C 0x95E5 1, le toca al segundo
+C 0x95E8 1, el segundo jugador ha perdido
+C 0x95F8 1, el segundo jugador ha perdido
+L 0x95FB pierde_un_maestro_p7
+C 0x95FB 1, el primer jugador ha perdido
+L 0x9604 pierde_un_maestro_p8
+C 0x9604 1, el primer jugador ha perdido
+C 0x960B 1, le toca al segundo
+L 0x960E pierde_un_maestro_p9
+C 0x9610 1, el segundo jugador sigue una partida a medias
+C 0x9613 la fase del segundo jugador, en dos cifras
+C 0x961C lo guardado del segundo jugador en las salas
+L 0x961F pierde_un_maestro_p10
+C 0x9621 los colores de los caracteres, tercio 1
+C 0x9624 de la pantalla, que hace de memoria
+C 0x9629 enemigos y maestros
+C 0x962C los pasos de sala que faltan para gastar una raya
+C 0x9632 9 bytes
+L 0x9636 pierde_un_maestro_p11
+C 0x9636 los colores de los caracteres, tercio 1
+C 0x9639 La de quien deja de jugar, en la parte de la VRAM que no se ve
+C 0x963C los colores de los caracteres, tercio 2
+C 0x963F para guardar otra
+C 0x9645 las vasijas rotas
+C 0x9648 sus vasijas rotas
+C 0x964B los enemigos que le faltan al segundo, y lo de las vasijas
+L 0x964E pierde_un_maestro_p12
+C 0x964E enemigos y maestros
+C 0x9654 1, no hay trozo de llave a la vista
+C 0x9657 5 bytes
+C 0x965C donde va la llave: direccion en la pantalla, linea y columna
+C 0x965F 6 bytes
+C 0x9661 que trozo de llave toca: 20h, 21h o 22h; 23h, ya estan los tres
+C 0x9664 ¿ya estan los tres trozos?
+C 0x966A La de la cosa A
+C 0x9671 3 bytes
+L 0x9673 pierde_un_maestro_p13
+C 0x9673 Apunta lo del que jugaba, y ensena de quien es el turno
+L 0x9677 guarda_lo_que_le_queda enemigos y maestros
+C 0x9677 fila 0, columna 11
+C 0x967C de la pantalla, que hace de memoria
+L 0x967F guarda_lo_que_le_queda_p1
+C 0x967F fila 2, columna 11
+C 0x9684 de la pantalla, que hace de memoria
+L 0x9688 queda_el_ultimo
+C 0x9688 fila 2, columna 11
+C 0x968B el que hay en HL, en la pantalla
+L 0x9691 game_over
+C 0x9691 las veinte fichas
+C 0x9694 fila 11, columna 10
+C 0x969C de DE a la direccion HL
+C 0x96A2 HL vueltas de 255
+L 0x96A6 espera_una_tecla
+L 0x96A8 espera_una_tecla_p1
+L 0x96AA espera_una_tecla_p2
+C 0x96AD la fila C
+L 0x96B0 espera_una_tecla_p3
+C 0x96B5 entre 2
+B 0x96CC ===== LO QUE VUELA =====
+L 0x96CC mueve_la_estrella En el nivel 3; la tira el segundo enemigo
+C 0x96CC tanto si juega uno como si juegan dos
+C 0x96D2 lo que falta para que el segundo tire una estrella
+C 0x96D8 el segundo enemigo
+C 0x96DA La de la cosa A
+C 0x96DD para pasar una direccion de un registro a otro
+C 0x96E1 1, escondido
+C 0x96E5 el sprite 2: 1, escondido
+C 0x96E9 su color
+C 0x96ED el sprite 2: su color
+C 0x96F3 los golpes que le quedan al segundo
+C 0x96F7 1, no hay estrella volando
+C 0x96FC lo que falta para mover la estrella
+C 0x96FF lo que falta para que el segundo tire una estrella
+C 0x9702 la estrella
+C 0x9704 La de la cosa A
+C 0x9707 1, escondido
+C 0x970B el sprite 2: su linea
+C 0x970E su linea
+C 0x9711 el sprite 2: su columna
+C 0x9714 su columna
+C 0x9717 su color
+C 0x971B de lo que vuela
+L 0x9725 mueve_la_estrella_p1
+L 0x9727 mueve_la_estrella_p2
+C 0x9727 hacia donde va la estrella
+C 0x972A hacia donde la tiraron
+L 0x972E mueve_la_estrella_p3
+C 0x972E 1, no hay estrella volando
+C 0x9733 lo que falta para mover la estrella
+C 0x9736 lo que falta para mover la estrella
+C 0x9738 lo que falta para mover la estrella
+C 0x973A la estrella
+C 0x973C La de la cosa A
+C 0x9745 para pasar una direccion de un registro a otro
+C 0x9748 hacia donde va la estrella
+C 0x974B hacia donde la tiraron
+C 0x974E para guardar otra
+C 0x9752 1, se mira el cuchillo; 0, la estrella
+C 0x9755 C y B, cada cuantos pasos piensa; HL, su rumbo
+L 0x9759 a_que_lado_esta_el_maestro de lo que vuela
+C 0x9759 la columna del maestro
+C 0x975C entre 2
+C 0x975E su columna
+C 0x9761 entre 2
+L 0x9765 mueve_lo_que_vuela C y B, cada cuantos pasos piensa; HL, su rumbo
+C 0x9765 lo que falta para pensar otra vez
+C 0x9768 ¿sigue con el mismo rumbo?
+C 0x9776 de lo que vuela
+L 0x977E mueve_lo_que_vuela_p1
+C 0x977E de lo que vuela
+L 0x9784 mueve_lo_que_vuela_p2
+C 0x9784 1, se mira el cuchillo; 0, la estrella
+C 0x978A la linea del maestro
+L 0x978F mueve_lo_que_vuela_p3
+C 0x978F la linea del maestro
+C 0x9792 16 puntos mas abajo
+L 0x9794 mueve_lo_que_vuela_p4
+C 0x9794 entre 2
+C 0x9796 su linea
+C 0x9799 entre 2
+L 0x97A5 mueve_lo_que_vuela_p5
+L 0x97A7 mueve_lo_que_vuela_p6
+C 0x97A7 lo que falta para pensar otra vez
+L 0x97AD mueve_lo_que_vuela_p7
+C 0x97AD lo que falta para pensar otra vez
+C 0x97B0 para guardar otra
+L 0x97B4 mueve_lo_que_vuela_p8
+C 0x97B4 lo que falta para pensar otra vez
+C 0x97B7 para pasar una direccion de un registro a otro
+C 0x97BB para pasar una direccion de un registro a otro
+C 0x97BF para pasar una direccion de un registro a otro
+L 0x97D4 mueve_lo_que_vuela_p9
+C 0x97D4 su linea
+L 0x97DB mueve_lo_que_vuela_p10
+C 0x97DB su linea
+L 0x97E2 mueve_lo_que_vuela_p11
+C 0x97E2 su columna
+L 0x97EB mueve_lo_que_vuela_p12
+C 0x97EB su columna
+L 0x97F4 mueve_lo_que_vuela_p13
+L 0x97F8 mueve_lo_que_vuela_p14
+L 0x97FA mueve_lo_que_vuela_p15
+C 0x97FF 1, se mira el cuchillo; 0, la estrella
+C 0x9805 al maestro
+L 0x980A mueve_lo_que_vuela_p16
+C 0x980A la estrella al maestro
+L 0x980D mueve_lo_que_vuela_p17
+C 0x980D 1, el maestro sigue vivo
+C 0x9816 1, se mira el cuchillo; 0, la estrella
+C 0x981C 0, el segundo enemigo espera para salir
+L 0x9820 mueve_lo_que_vuela_p18
+C 0x9822 el paso de la zancada
+C 0x9827 el paso de la zancada
+L 0x982D mueve_lo_que_vuela_p19
+L 0x9831 mueve_lo_que_vuela_p20
+C 0x9831 1, se mira el cuchillo; 0, la estrella
+C 0x983A HL, el dibujo; DE, a donde
+C 0x983D voz B
+L 0x9841 mueve_lo_que_vuela_p21
+C 0x9841 para guardar otra
+C 0x9849 para pasar una direccion de un registro a otro
+C 0x984C para pasar una direccion de un registro a otro
+C 0x9850 el dibujo del sprite 60
+C 0x9855 mirando a la izquierda
+L 0x985A mueve_lo_que_vuela_p22
+C 0x985D HL, el dibujo; DE, a donde
+L 0x9860 mueve_lo_que_vuela_p23
+C 0x9860 la voz C
+C 0x9866 Si no suena otro mas importante
+L 0x986A mira_si_le_da la estrella al maestro
+C 0x986C la linea del maestro
+C 0x986F 10 puntos mas abajo
+L 0x9871 mira_si_le_da_p1
+C 0x9871 ¿a su altura?
+L 0x987C mira_si_le_da_p2
+C 0x987E la columna del maestro
+C 0x9881 6 puntos mas a la izquierda
+L 0x9883 mira_si_le_da_p3
+C 0x9883 ¿encima?
+C 0x9886 solo la primera vez
+L 0x988D mira_si_le_da_p4
+C 0x988D su columna
+L 0x9898 mira_si_le_da_p5
+C 0x989A 1, escondido
+C 0x98A0 1, no hay estrella volando
+L 0x98A4 mira_si_le_da_p6
+C 0x98A9 su columna
+L 0x98B1 mira_si_le_da_p7
+C 0x98B1 su columna
+L 0x98B7 mira_si_le_da_p8
+C 0x98B7 su color
+L 0x98BC mueve_el_cuchillo Desde el nivel 2; cruza la pantalla de lado a lado
+C 0x98BC tanto si juega uno como si juegan dos
+C 0x98C2 1, no hay cuchillo volando
+C 0x98C8 lo que falta para que salga un cuchillo
+C 0x98CB lo que falta para que salga un cuchillo
+C 0x98CD el primer enemigo
+C 0x98CF el enemigo A: si esta entre dos filas, no
+C 0x98D5 el segundo enemigo
+C 0x98D7 el enemigo A: si esta entre dos filas, no
+C 0x98DD el maestro
+C 0x98DF el enemigo A: si esta entre dos filas, no
+C 0x98E5 el cuchillo
+C 0x98E7 La de la cosa A
+C 0x98EA 1, escondido
+C 0x98EE la linea del maestro
+C 0x98F1 su linea
+C 0x98F4 la columna del maestro
+C 0x98F7 entre 2
+C 0x98FE su columna
+L 0x9906 mueve_el_cuchillo_p1
+C 0x9906 su columna
+L 0x990C mueve_el_cuchillo_p2
+C 0x990C hacia donde va el cuchillo
+C 0x990F hacia donde lo tiraron
+C 0x9913 1, no hay cuchillo volando
+C 0x9918 lo que falta para mover el cuchillo
+L 0x991C mueve_el_cuchillo_p3
+C 0x991C lo que falta para que salga un cuchillo
+C 0x991F lo que falta para que salga un cuchillo
+L 0x9922 mueve_el_cuchillo_p4
+C 0x9922 lo que falta para mover el cuchillo
+C 0x9925 lo que falta para mover el cuchillo
+C 0x9927 lo que falta para mover el cuchillo
+C 0x9929 el cuchillo
+C 0x992B La de la cosa A
+C 0x9934 para pasar una direccion de un registro a otro
+C 0x9937 hacia donde va el cuchillo
+C 0x993A hacia donde lo tiraron
+C 0x993D para guardar otra
+C 0x9942 1, se mira el cuchillo; 0, la estrella
+C 0x9945 C y B, cada cuantos pasos piensa; HL, su rumbo
+L 0x9949 mira_si_le_da_el_cuchillo al maestro
+C 0x994B la linea del maestro
+L 0x994E mira_si_le_da_el_cuchillo_p1
+C 0x994E su linea
+L 0x9959 mira_si_le_da_el_cuchillo_p2
+C 0x995B la columna del maestro
+C 0x995E 8 puntos mas a la izquierda
+L 0x9960 mira_si_le_da_el_cuchillo_p3
+C 0x9960 su columna
+C 0x9963 solo la primera vez
+L 0x996A mira_si_le_da_el_cuchillo_p4
+C 0x996A su columna
+L 0x9974 mira_si_le_da_el_cuchillo_p5
+C 0x9976 1, escondido
+C 0x997C 1, no hay cuchillo volando
+C 0x9981 lo que falta para que salga un cuchillo
+L 0x9985 cambia_el_orden_de_pintar El chip solo ensena cuatro sprites por linea
+C 0x9985 1, se puede cambiar el orden
+C 0x998C donde estan los dos enemigos
+L 0x9992 cambia_el_orden_de_pintar_p1
+C 0x9994 La de la cosa A
+C 0x9997 su linea
+C 0x999D su columna
+L 0x99B1 mira_si_estan_a_la_misma_altura
+C 0x99B1 donde estan los dos enemigos
+L 0x99B6 mira_si_estan_a_la_misma_altura_p1
+C 0x99B6 la columna del maestro
+C 0x99B9 entre 2
+C 0x99BB donde estan los dos enemigos
+C 0x99BD donde estan los dos enemigos
+L 0x99CA mira_si_estan_a_la_misma_altura_p2
+L 0x99D3 mira_si_estan_a_la_misma_altura_p3
+L 0x99D8 mira_si_estan_a_la_misma_altura_p4
+C 0x99D8 1, el orden de pintar esta cambiado
+C 0x99DF donde estan los dos enemigos
+C 0x99E2 la linea del maestro
+C 0x99E5 entre 2
+C 0x99E7 donde estan los dos enemigos
+C 0x99E9 donde estan los dos enemigos
+C 0x99F5 las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+L 0x99FA mira_si_estan_a_la_misma_altura_p5
+C 0x99FA las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+C 0x99FD por que cosa se empieza a pintar: cambia cuando se juntan, para que no desaparezca siempre la misma
+C 0x9A00 los enemigos, delante
+L 0x9A04 mira_si_estan_a_la_misma_altura_p6
+C 0x9A0C las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+L 0x9A11 mira_si_estan_a_la_misma_altura_p7
+C 0x9A11 las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+L 0x9A14 mira_si_estan_a_la_misma_altura_p8
+C 0x9A14 por que cosa se empieza a pintar: cambia cuando se juntan, para que no desaparezca siempre la misma
+L 0x9A18 orden_de_siempre
+C 0x9A19 1, el orden de pintar esta cambiado
+C 0x9A1C las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+C 0x9A1F las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+L 0x9A29 el_otro_orden los enemigos, delante
+C 0x9A2B 1, el orden de pintar esta cambiado
+C 0x9A2E las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+C 0x9A31 las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+C 0x9A3A las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+C 0x9A3D las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+L 0x9A47 el_otro_orden_p1
+L 0x9A48 el_otro_orden_p2
+C 0x9A48 1, escondido
+C 0x9A4B su linea
+C 0x9A52 la siguiente
+L 0x9A57 con_que_cosa_se_queda El quinto sprite de la linea, segun el chip
+C 0x9A57 ¿habia mas de cuatro?
+C 0x9A5B las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+C 0x9A5E por que cosa se empieza a pintar: cambia cuando se juntan, para que no desaparezca siempre la misma
+C 0x9A63 1, se puede cambiar el orden
+L 0x9A67 con_que_cosa_se_queda_p1
+C 0x9A67 el numero del quinto sprite
+C 0x9A6C por que cosa se empieza a pintar: cambia cuando se juntan, para que no desaparezca siempre la misma
+L 0x9A70 con_que_cosa_se_queda_p2
+C 0x9A70 su columna
+C 0x9A73 su linea
+C 0x9A77 las escondidas no cuentan
+L 0x9A7D con_que_cosa_se_queda_p3
+C 0x9A7D su color
+C 0x9A80 su dibujo
+C 0x9A83 para pasar una direccion de un registro a otro
+C 0x9A86 para pasar una direccion de un registro a otro
+L 0x9A8C con_que_cosa_se_queda_p4
+C 0x9A8C por que cosa se empieza a pintar: cambia cuando se juntan, para que no desaparezca siempre la misma
+C 0x9A91 1, se puede cambiar el orden
+B 0x9A95 ===== GOLPEAR VASIJAS =====
+L 0x9A95 puno_a_la_derecha mira si hay una vasija
+C 0x9A98 el que hay en HL, en la pantalla
+C 0x9A9B una vasija entera
+C 0x9A9F una ya tocada
+C 0x9AA1 se rompe
+L 0x9AA4 puno_a_la_derecha_p1
+C 0x9AA4 la columna del maestro
+C 0x9AA7 como cae entre dos caracteres
+L 0x9AB4 puno_a_la_derecha_p2
+C 0x9AB4 la columna del maestro
+C 0x9AB7 16 puntos mas a la derecha
+L 0x9AB9 primer_golpe se agrieta
+C 0x9AB9 A, la columna
+C 0x9ABE HL, donde
+C 0x9AC1 DE, segun a quien le toque
+C 0x9AC4 5 en la cifra 1
+C 0x9AC7 E, cuantos; C, en que cifra; se suman sobre la propia pantalla
+L 0x9ACB segundo_golpe se rompe
+C 0x9ACB la columna del maestro
+C 0x9ACE como cae entre dos caracteres
+L 0x9ADB segundo_golpe_p1
+C 0x9ADB la columna del maestro
+C 0x9ADE 16 puntos mas a la derecha
+L 0x9AE0 segundo_golpe_p2
+C 0x9AE0 A, la columna
+L 0x9AE3 empieza_a_romperse y 200 puntos
+C 0x9AE3 la vasija que se rompe: el paso, lo que falta y donde esta
+C 0x9AF5 DE, segun a quien le toque
+C 0x9AF8 1 en la cifra 2
+C 0x9AFB E, cuantos; C, en que cifra; se suman sobre la propia pantalla
+L 0x9AFF borra_la_vasija cuatro caracteres
+C 0x9B02 un renglon de la pantalla
+L 0x9B06 borra_la_vasija_p1
+C 0x9B06 HL, sin tocar A
+L 0x9B12 donde_cae_el_golpe
+C 0x9B12 la columna del maestro
+C 0x9B15 16 puntos mas a la derecha
+L 0x9B17 donde_cae_el_golpe_2 A, la columna
+C 0x9B17 su columna
+C 0x9B1A la linea del maestro
+C 0x9B1D 4 puntos mas abajo
+L 0x9B1F donde_cae_el_golpe_2_p1
+C 0x9B1F las vasijas rotas
+C 0x9B26 HL, la fila; A, la columna
+C 0x9B2B le da tiempo al chip de video
+C 0x9B2E su columna
+L 0x9B35 puno_a_la_izquierda mira si hay una vasija
+C 0x9B35 la columna del maestro
+C 0x9B38 8 puntos mas a la izquierda
+C 0x9B3A A, la columna
+C 0x9B3D el que hay en HL, en la pantalla
+L 0x9B51 puno_a_la_izquierda_p1
+C 0x9B51 la columna del maestro
+C 0x9B54 como cae entre dos caracteres
+C 0x9B59 la columna del maestro
+C 0x9B5C 16 puntos mas a la izquierda
+C 0x9B5E se agrieta
+L 0x9B62 puno_a_la_izquierda_p2
+C 0x9B62 la columna del maestro
+C 0x9B65 como cae entre dos caracteres
+C 0x9B6A la columna del maestro
+C 0x9B6D 16 puntos mas a la izquierda
+L 0x9B73 puno_a_la_izquierda_p3
+C 0x9B73 la columna del maestro
+C 0x9B76 como cae entre dos caracteres
+L 0x9B7F puno_a_la_izquierda_p4
+C 0x9B7F la columna del maestro
+C 0x9B82 8 puntos mas a la izquierda
+C 0x9B84 se agrieta
+L 0x9B88 puno_a_la_izquierda_p5
+C 0x9B88 la columna del maestro
+C 0x9B8B como cae entre dos caracteres
+L 0x9B94 puno_a_la_izquierda_p6
+C 0x9B94 la columna del maestro
+C 0x9B97 8 puntos mas a la izquierda
+L 0x9B9D patada_a_la_derecha mira si hay una vasija
+C 0x9B9D la columna del maestro
+C 0x9BA0 24 puntos mas a la derecha
+C 0x9BA2 su columna
+C 0x9BA5 la linea del maestro
+C 0x9BA8 12 puntos mas abajo
+C 0x9BAD el que hay en HL, en la pantalla
+L 0x9BB9 patada_a_la_derecha_p1
+C 0x9BB9 la columna del maestro
+C 0x9BBC como cae entre dos caracteres
+L 0x9BC7 patada_a_la_derecha_p2
+C 0x9BC7 la columna del maestro
+C 0x9BCA 24 puntos mas a la derecha
+C 0x9BCC su columna
+C 0x9BCF la linea del maestro
+C 0x9BD2 12 puntos mas abajo
+L 0x9BD4 patada_a_la_derecha_p3
+C 0x9BD9 HL, donde
+C 0x9BDC DE, segun a quien le toque
+C 0x9BDF 5 en la cifra 1
+C 0x9BE2 E, cuantos; C, en que cifra; se suman sobre la propia pantalla
+L 0x9BE6 patada_a_la_derecha_p4
+C 0x9BE6 la columna del maestro
+C 0x9BE9 como cae entre dos caracteres
+L 0x9BF4 patada_a_la_derecha_p5
+C 0x9BF4 la columna del maestro
+C 0x9BF7 24 puntos mas a la derecha
+C 0x9BF9 su columna
+C 0x9BFC la linea del maestro
+C 0x9BFF 12 puntos mas abajo
+L 0x9C01 patada_a_la_derecha_p6
+C 0x9C04 y 200 puntos
+L 0x9C08 patada_a_la_izquierda mira si hay una vasija
+C 0x9C08 la columna del maestro
+C 0x9C0B 16 puntos mas a la izquierda
+C 0x9C0D su columna
+C 0x9C10 la linea del maestro
+C 0x9C13 12 puntos mas abajo
+C 0x9C18 el que hay en HL, en la pantalla
+L 0x9C2C patada_a_la_izquierda_p1
+C 0x9C2C la columna del maestro
+C 0x9C2F como cae entre dos caracteres
+C 0x9C32 la columna del maestro
+C 0x9C35 24 puntos mas a la izquierda
+C 0x9C37 su columna
+C 0x9C3A la linea del maestro
+C 0x9C3D 12 puntos mas abajo
+L 0x9C43 patada_a_la_izquierda_p2
+C 0x9C43 la columna del maestro
+C 0x9C46 como cae entre dos caracteres
+C 0x9C49 la columna del maestro
+C 0x9C4C 24 puntos mas a la izquierda
+C 0x9C4E su columna
+C 0x9C51 la linea del maestro
+C 0x9C54 12 puntos mas abajo
+L 0x9C5A patada_a_la_izquierda_p3
+C 0x9C5A la columna del maestro
+C 0x9C5D como cae entre dos caracteres
+L 0x9C66 patada_a_la_izquierda_p4
+C 0x9C66 la columna del maestro
+C 0x9C69 16 puntos mas a la izquierda
+C 0x9C6B su columna
+C 0x9C6E la linea del maestro
+C 0x9C71 12 puntos mas abajo
+L 0x9C77 patada_a_la_izquierda_p5
+C 0x9C77 la columna del maestro
+C 0x9C7A como cae entre dos caracteres
+L 0x9C83 patada_a_la_izquierda_p6
+C 0x9C83 la columna del maestro
+C 0x9C86 16 puntos mas a la izquierda
+C 0x9C88 su columna
+C 0x9C8B la linea del maestro
+C 0x9C8E 12 puntos mas abajo
+L 0x9C94 coge_el_trozo si el maestro esta encima
+C 0x9C94 1, no hay trozo de llave a la vista
+C 0x9C99 IY
+C 0x9C9C la linea del maestro
+C 0x9C9F 12 puntos mas abajo
+L 0x9CA3 coge_el_trozo_p1
+L 0x9CAE coge_el_trozo_p2
+C 0x9CAE la columna del maestro
+C 0x9CB1 6 puntos mas a la izquierda
+L 0x9CB5 coge_el_trozo_p3
+L 0x9CC0 coge_el_trozo_p4
+C 0x9CC0 la linea del maestro
+C 0x9CC3 16 puntos mas abajo
+C 0x9CC8 la columna del maestro
+L 0x9CD0 coge_el_trozo_p5
+L 0x9CD1 coge_el_trozo_p6
+C 0x9CD1 1, lleva el trozo encima
+L 0x9CD5 ficha_del_trozo IY
+C 0x9CD7 que trozo de llave toca: 20h, 21h o 22h; 23h, ya estan los tres
+C 0x9CDA La de la cosa A
+C 0x9CDD para pasar una direccion de un registro a otro
+L 0x9CE4 se_escapa_el_trozo En el nivel 3, el trozo da vueltas por la pantalla
+C 0x9CE4 tanto si juega uno como si juegan dos
+C 0x9CEA 1, no hay trozo de llave a la vista
+C 0x9CEF 1, lleva el trozo encima
+C 0x9CF4 lo que falta para que se mueva el trozo
+C 0x9CF7 lo que falta para que se mueva el trozo
+C 0x9CF9 lo que falta para que se mueva el trozo
+C 0x9CFB cinco sitios fijos
+C 0x9CFE IY
+C 0x9D01 por donde se escapa el trozo
+C 0x9D09 hacia donde se escapa el trozo
+L 0x9D0E se_escapa_el_trozo_p1
+L 0x9D15 se_escapa_el_trozo_p2
+L 0x9D1C se_escapa_el_trozo_p3
+C 0x9D22 ¿ha llegado a la esquina?
+L 0x9D29 se_escapa_el_trozo_p4
+C 0x9D29 hacia donde se escapa el trozo
+L 0x9D3B se_escapa_el_trozo_p5
+L 0x9D40 se_escapa_el_trozo_p6
+L 0x9D44 se_escapa_el_trozo_p7
+L 0x9D45 se_escapa_el_trozo_p8
+C 0x9D48 hacia donde se escapa el trozo
+L 0x9D50 se_escapa_el_trozo_p9
+C 0x9D52 hacia donde se escapa el trozo
+L 0x9D56 da_la_vuelta_en_las_esquinas cinco sitios fijos
+C 0x9D56 esquinas de la huida
+L 0x9D5B da_la_vuelta_en_las_esquinas_p1
+C 0x9D69 hacia donde se escapa el trozo
+L 0x9D6D da_la_vuelta_en_las_esquinas_p2
+L 0x9D6E da_la_vuelta_en_las_esquinas_p3
+L 0x9D73 deja_el_trozo Si esta justo en el hueco de la llave
+C 0x9D73 1, no hay trozo de llave a la vista
+C 0x9D78 la voz B
+C 0x9D7E Si no suena otro mas importante
+C 0x9D81 que trozo de llave toca: 20h, 21h o 22h; 23h, ya estan los tres
+C 0x9D84 La de la cosa A
+C 0x9D87 donde va la llave: direccion en la pantalla, linea y columna
+C 0x9D8A su linea
+C 0x9D90 donde va la llave: direccion en la pantalla, linea y columna
+L 0x9D96 deja_el_trozo_p1
+C 0x9D96 que trozo de llave toca: 20h, 21h o 22h; 23h, ya estan los tres
+L 0x9DA4 deja_el_trozo_p2
+C 0x9DA4 su columna
+L 0x9DAB deja_el_trozo_p3
+L 0x9DB3 deja_el_trozo_p4
+C 0x9DB3 fila 0, columna 0
+C 0x9DB6 donde va la llave: direccion en la pantalla, linea y columna
+C 0x9DBB que trozo de llave toca: 20h, 21h o 22h; 23h, ya estan los tres
+L 0x9DC4 deja_el_trozo_p5
+C 0x9DC9 los cuatro caracteres de ese trozo de llave
+C 0x9DCD el siguiente hueco de la llave
+L 0x9DD3 trozo_puesto
+C 0x9DD4 que trozo de llave toca: 20h, 21h o 22h; 23h, ya estan los tres
+C 0x9DDE las dos voces
+L 0x9DE6 trozo_puesto_p1
+C 0x9DE9 de B caracteres cada uno
+C 0x9DEE 1, no hay trozo de llave a la vista
+C 0x9DF1 1, lleva el trozo encima
+C 0x9DF5 las vasijas rotas
+C 0x9DF8 1, escondido
+C 0x9DFC 5 en la cifra 2
+L 0x9DFF trozo_puesto_p2
+C 0x9DFF DE, segun a quien le toque
+C 0x9E02 E, cuantos; C, en que cifra; se suman sobre la propia pantalla
+L 0x9E29 espera HL vueltas de 255
+L 0x9E2C espera_p1
+C 0x9E34 HL vueltas de 255
+B 0x9E37 ===== PINTAR =====
+L 0x9E37 carga_los_dibujos_comprimidos los caracteres, en un tercio
+L 0x9E42 descomprime Linea a linea: o es la de arriba repetida, o una nueva
+L 0x9E48 descomprime_p1
+L 0x9E4A descomprime_p2
+C 0x9E4D la cifra alta: en que caracter; la baja, en que linea
+C 0x9E50 en que caracter esta el siguiente hueco
+L 0x9E6D descomprime_p3
+C 0x9E74 las lineas que quedan, todas iguales
+L 0x9E7A descomprime_p4
+L 0x9E7F descomprime_p5
+C 0x9E80 ¿8?
+L 0x9E84 descomprime_p6
+L 0x9E8A descomprime_p7
+L 0x9E8C descomprime_p8
+L 0x9E8F descomprime_p9
+C 0x9E8F un byte a la pantalla, por el puerto
+L 0x9E98 sube_A_caracteres de ocho bytes
+L 0x9EA2 sube_A_caracteres_p1
+L 0x9EAB sube_A_caracteres_p2
+C 0x9EAB lo guarda en los de repuesto
+L 0x9EAC sube_A_caracteres_p3
+C 0x9EAF un byte a la pantalla, por el puerto
+C 0x9EB6 y lo recupera
+L 0x9EB8 carga_los_colores en un tercio
+L 0x9EBF carga_los_colores_p1
+L 0x9EC9 carga_los_colores_p2
+C 0x9EC9 un byte a la pantalla, por el puerto
+C 0x9ED1 la siguiente
+L 0x9ED5 descomprime_la_sala A partir de HL
+L 0x9EDB descomprime_la_sala_p1
+L 0x9EE3 descomprime_la_sala_p2
+C 0x9EE3 un byte a la pantalla, por el puerto
+L 0x9EED descomprime_la_sala_p3
+C 0x9EED un byte a la pantalla, por el puerto
+L 0x9EF0 descomprime_la_sala_p4
+L 0x9EFA encadena_las_fichas Cada cosa dice cual va detras
+L 0x9EFB encadena_las_fichas_p1
+C 0x9EFC que cosa es
+C 0x9F00 donde esta su ficha, parte baja
+C 0x9F03 donde esta su ficha, parte alta
+C 0x9F08 para pasar una direccion de un registro a otro
+C 0x9F0C para pasar una direccion de un registro a otro
+C 0x9F13 la siguiente, parte baja
+C 0x9F16 la siguiente, parte alta
+C 0x9F19 para pasar una direccion de un registro a otro
+C 0x9F1C para pasar una direccion de un registro a otro
+C 0x9F24 7 bytes
+C 0x9F29 las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+C 0x9F30 donde esta su ficha, parte baja
+C 0x9F33 que cosa es
+L 0x9F37 sube_los_sprites Siguiendo la cadena
+C 0x9F37 los atributos de los sprites
+C 0x9F3F por que cosa se empieza a pintar: cambia cuando se juntan, para que no desaparezca siempre la misma
+C 0x9F42 para pasar una direccion de un registro a otro
+L 0x9F45 sube_los_sprites_p1
+C 0x9F45 para pasar una direccion de un registro a otro
+C 0x9F49 donde esta su ficha, parte baja
+C 0x9F4C donde esta su ficha, parte alta
+L 0x9F54 sube_los_sprites_p2
+L 0x9F57 sube_los_sprites_p3
+C 0x9F58 un byte a la pantalla, por el puerto
+L 0x9F5E sube_los_sprites_p4
+C 0x9F5E la siguiente, parte baja
+C 0x9F61 la siguiente, parte alta
+C 0x9F64 para pasar una direccion de un registro a otro
+C 0x9F67 por que cosa se empieza a pintar: cambia cuando se juntan, para que no desaparezca siempre la misma
+L 0x9F7B ensena_B_fichas las hace visibles
+L 0x9F7C ensena_B_fichas_p1
+L 0x9F83 ensena_B_fichas_p2
+L 0x9F8A busca_la_ficha La de la cosa A
+C 0x9F8A las cosas que se pintan, encadenadas: numero, donde esta su ficha y cual va detras
+L 0x9F8E busca_la_ficha_p1
+C 0x9F8E que cosa es
+C 0x9F93 el siguiente: cinco bytes mas alla
+C 0x9F96 la siguiente
+L 0x9F9A busca_la_ficha_p2
+C 0x9F9A donde esta su ficha, parte baja
+C 0x9F9D donde esta su ficha, parte alta
+C 0x9FA0 para pasar una direccion de un registro a otro
+C 0x9FA3 para pasar una direccion de un registro a otro
+L 0x9FA8 llena_la_VRAM HL bytes con A, desde DE
+L 0x9FAB llena_la_VRAM_p1
+L 0x9FB3 llena_la_VRAM_p2
+C 0x9FB4 un byte a la pantalla, por el puerto
+L 0x9FBF lee_un_caracter el que hay en HL, en la pantalla
+L 0x9FC3 lee_el_siguiente sin volver a decir donde
+C 0x9FC4 el puerto de leer, que dice la BIOS
+C 0x9FC8 el chip pasa solo al siguiente
+L 0x9FCC sube_un_sprite_del_reves Punto a punto
+C 0x9FCC un renglon de la pantalla
+L 0x9FD2 sube_un_sprite_del_reves_p1
+C 0x9FD2 la otra mitad, primero: dieciseis atras
+C 0x9FD6 HL, sin tocar A
+L 0x9FDB sube_un_sprite_del_reves_p2
+L 0x9FE0 sube_un_sprite_del_reves_p3
+C 0x9FE3 un punto de un lado
+C 0x9FE7 al otro
+L 0x9FE9 sube_un_sprite_del_reves_p4
+C 0x9FEB entre 2
+C 0x9FF0 un byte a la pantalla, por el puerto
+L 0x9FFB parpadea B caracteres
+C 0x9FFB ¿toca?
+C 0xA006 encendido o apagado
+L 0xA00F parpadea_p1
+L 0xA014 parpadea_p2
+C 0xA018 los colores de los caracteres, tercio 1
+C 0xA01C HL, sin tocar A
+L 0xA01F repite_un_color
+C 0xA01F un byte a la pantalla, por el puerto
+L 0xA025 al_chip_de_video un byte a la pantalla, por el puerto
+C 0xA027 por que puerto se le mandan datos al chip de video
+L 0xA030 suma_puntos E, cuantos; C, en que cifra; se suman sobre la propia pantalla
+C 0xA030 fila 0, columna 0
+L 0xA038 suma_puntos_p1
+C 0xA038 hasta su cifra
+C 0xA03B el que hay en HL, en la pantalla
+C 0xA03F A, la cifra; E, lo que se lleva
+L 0xA049 suma_puntos_p2
+C 0xA04A ¿se lleva una?
+C 0xA050 el que hay en HL, en la pantalla
+C 0xA053 A, la cifra; E, lo que se lleva
+L 0xA05D suma_puntos_p3
+L 0xA05F suma_a_una_cifra A, la cifra; E, lo que se lleva
+L 0xA061 suma_a_una_cifra_p1
+C 0xA062 ¿pasa de nueve?
+L 0xA069 suma_a_una_cifra_p2
+L 0xA06C escribe_la_cifra
+C 0xA071 un byte a la pantalla, por el puerto
+L 0xA075 resta_uno Tambien sobre la pantalla
+C 0xA075 fila 0, columna 0
+L 0xA07A resta_uno_p1
+C 0xA07B el que hay en HL, en la pantalla
+C 0xA07F ¿menos de cero?
+L 0xA088 resta_uno_p2
+L 0xA091 resta_uno_p3
+C 0xA095 cuantas hay que poner a nueve
+L 0xA097 resta_uno_p4
+C 0xA09A las de la derecha, a nueve
+L 0xA0A0 resta_uno_p5
+L 0xA0A4 resta_uno_p6
+C 0xA0A4 el que hay en HL, en la pantalla
+C 0xA0A7 ¿todo ceros?
+L 0xA0B1 resta_uno_p7
+L 0xA0B4 escribe_los_letreros HL: cuantos, y cada uno con su sitio y su largo
+C 0xA0B4 cuantos letreros
+L 0xA0B6 escribe_los_letreros_p1
+C 0xA0B7 donde
+L 0xA0C4 escribe_los_letreros_p2
+C 0xA0C5 el hueco
+L 0xA0CB escribe_los_letreros_p3
+C 0xA0CB un byte a la pantalla, por el puerto
+L 0xA0D5 mira_el_record
+C 0xA0D5 fila 0, columna 2
+C 0xA0D8 1, le toca al segundo
+C 0xA0DE fila 2, columna 2
+L 0xA0E1 mira_el_record_p1
+C 0xA0E6 el record, en cifras
+L 0xA0EC mira_el_record_p2
+C 0xA0EC sin volver a decir donde
+C 0xA0EF cifra a cifra
+L 0xA0FA mira_el_record_p3
+L 0xA0FE mira_el_record_p4
+C 0xA102 de la pantalla, que hace de memoria
+L 0xA10A da_un_maestro_mas Cada diez mil puntos, hasta siete
+C 0xA10A fila 2, columna 11
+C 0xA10D el que hay en HL, en la pantalla
+C 0xA113 los enemigos que le faltan al primero, y lo de las vasijas
+C 0xA117 cuando gana un maestro mas el primero
+C 0xA11B fila 0, columna 3
+C 0xA11E 1, le toca al segundo
+C 0xA124 los enemigos que le faltan al segundo, y lo de las vasijas
+C 0xA128 cuando gana un maestro mas el segundo
+C 0xA12C fila 2, columna 3
+L 0xA12F da_un_maestro_mas_p1
+C 0xA12F el que hay en HL, en la pantalla
+C 0xA132 ¿las decenas de millar han llegado a la que toca?
+L 0xA144 da_un_maestro_mas_p2
+C 0xA147 1 en la cifra 1
+C 0xA14A E, cuantos; C, en que cifra; se suman sobre la propia pantalla
+C 0xA153 la voz C
+C 0xA159 Si no suena otro mas importante
+L 0xA15D gasta_el_tiempo uno cada 32 cuadros; a cero, muere
+C 0xA15D lo que falta para quitar un segundo
+C 0xA160 lo que falta para quitar un segundo
+C 0xA162 lo que falta para quitar un segundo
+C 0xA16A Tambien sobre la pantalla
+C 0xA170 solo la primera vez
+L 0xA173 avisa_de_que_queda_poco un pitido
+C 0xA173 fila 2, columna 19
+C 0xA176 el que hay en HL, en la pantalla
+C 0xA17C la voz B
+C 0xA182 Si no suena otro mas importante
+L 0xA186 pone_el_tiempo a 999
+C 0xA186 fila 2, columna 19
+C 0xA189 HL, sin tocar A
+C 0xA18E 999
+L 0xA190 pone_el_tiempo_p1
+C 0xA190 un byte a la pantalla, por el puerto
+L 0xA196 pinta_las_paredes de ladrillo, a los lados
+C 0xA196 fila 4, columna 0
+C 0xA199 HL, sin tocar A
+L 0xA1A1 pinta_las_paredes_p1
+L 0xA1A4 pinta_las_paredes_p2
+C 0xA1A5 la primera y la ultima columna
+C 0xA1AE un byte a la pantalla, por el puerto
+L 0xA1B3 pinta_las_paredes_p3
+C 0xA1B4 un byte a la pantalla, por el puerto
+L 0xA1B7 pinta_las_paredes_p4
+L 0xA1BD pone_un_dato_a_B_fichas C, el color
+C 0xA1BD La de la cosa A
+L 0xA1C3 pone_un_dato_a_B_fichas_p1
+C 0xA1C6 la siguiente
+L 0xA1CB pinta_la_barra DE, los caracteres
+C 0xA1CE fila 0, columna 26
+L 0xA1D1 pinta_la_barra_p1
+C 0xA1D2 HL, sin tocar A
+L 0xA1D9 pinta_la_barra_p2
+C 0xA1DA un byte a la pantalla, por el puerto
+L 0xA1E2 pinta_la_barra_p3
+C 0xA1E2 un byte a la pantalla, por el puerto
+L 0xA1E7 pinta_la_barra_p4
+C 0xA1EB un renglon de la pantalla
+L 0xA1F2 apunta_a_la_VRAM HL, sin tocar A
+L 0xA1F8 pone_A_cada_siete B veces, desde HL: un dato de cada ficha
+L 0xA1FB pone_A_cada_siete_p1
+L 0xA200 pone_las_vasijas De una en una, de dos colores
+L 0xA201 pone_las_vasijas_p1
+L 0xA204 pone_las_vasijas_p2
+C 0xA204 fila 4, columna 1
+L 0xA20A pone_las_vasijas_p3
+L 0xA20E pone_las_vasijas_p4
+C 0xA214 un renglon de la pantalla
+L 0xA21C pone_las_vasijas_p5
+C 0xA221 para pintar las vasijas de dos colores
+C 0xA229 A y el siguiente, uno al lado del otro
+C 0xA22C 32 bytes
+C 0xA231 A y el siguiente, uno al lado del otro
+C 0xA236 para pintar las vasijas de dos colores
+L 0xA23B pone_las_vasijas_p6
+C 0xA23D A y el siguiente, uno al lado del otro
+C 0xA240 32 bytes
+C 0xA245 A y el siguiente, uno al lado del otro
+C 0xA249 para pintar las vasijas de dos colores
+L 0xA24C pone_las_vasijas_p7
+C 0xA24D una pequena espera entre vasija y vasija
+C 0xA250 HL vueltas de 255
+L 0xA25E pone_las_vasijas_p8
+C 0xA25E el siguiente grupo
+L 0xA267 pinta_dos_caracteres A y el siguiente, uno al lado del otro
+L 0xA268 pinta_dos_caracteres_p1
+C 0xA268 HL, sin tocar A
+C 0xA26B un byte a la pantalla, por el puerto
+L 0xA26F pinta_dos_caracteres_p2
+C 0xA26F un byte a la pantalla, por el puerto
+L 0xA273 pinta_dos_renglones de B caracteres cada uno
+C 0xA27A un renglon de la pantalla
+L 0xA283 pinta_dos_renglones_p1
+C 0xA283 HL, sin tocar A
+L 0xA286 pinta_dos_renglones_p2
+C 0xA286 un byte a la pantalla, por el puerto
+L 0xA28E lee_un_mando A, cual; con el bit 7, su boton
+C 0xA28F 1, le toca al segundo
+C 0xA295 1, una sola palanca para los dos
+L 0xA29C lee_un_mando_p1
+L 0xA2A7 lee_un_mando_p2
+L 0xA2AC lee_un_mando_p3
+L 0xA2AE lee_una_fila_del_teclado la fila C
+L 0xA2B5 busca_por_donde_rodear
+L 0xA2BB busca_por_donde_rodear_p1
+C 0xA2BB como lo rodea: que obstaculo es
+C 0xA2BE ¿de ese obstaculo?
+C 0xA2C6 como lo rodea: 1, ya ha probado un lado
+L 0xA2D0 busca_por_donde_rodear_p2
+C 0xA2D3 como lo rodea: lo que le faltaba
+C 0xA2D6 lo que falta para pensar otra vez
+L 0xA2DA busca_por_donde_rodear_p3
+C 0xA2E4 lo que falta para pensar otra vez
+L 0xA2E9 busca_por_donde_rodear_p4
+C 0xA2E9 lo que falta para pensar otra vez
+L 0xA2EE busca_por_donde_rodear_p5
+C 0xA2EF cinco bytes por caso
+L 0xA2F7 sigue_rodeando
+L 0xA2FA sigue_rodeando_p1
+C 0xA2FA como lo rodea: que obstaculo es
+C 0xA309 lo que falta para pensar otra vez
+L 0xA30E anda_menos_sin_usar
+C 0xA30E lo que falta para pensar otra vez
+L 0xA313 anda_menos_sin_usar_p1
+L 0xA318 no_cabe_de_alto empieza a rodear
+C 0xA31B como lo rodea: que obstaculo es
+C 0xA321 el maestro que el enemigo
+C 0xA327 1, va hacia arriba o hacia un lado libre
+C 0xA32D como lo rodea: que obstaculo es
+L 0xA333 no_cabe_de_alto_p1
+C 0xA333 como lo rodea: que obstaculo es
+L 0xA337 no_cabe_de_alto_p2
+L 0xA33B no_cabe_de_alto_p3
+C 0xA33B 1, va hacia arriba o hacia un lado libre
+C 0xA341 como lo rodea: que obstaculo es
+L 0xA347 no_cabe_de_alto_p4
+C 0xA347 como lo rodea: que obstaculo es
+L 0xA34B no_cabe_de_alto_p5
+L 0xA34D no_cabe_de_alto_p6
+C 0xA34D lo que falta para pensar otra vez
+C 0xA350 como lo rodea: lo que le faltaba
+C 0xA353 lo que falta para pensar otra vez
+L 0xA358 no_cabe_de_alto_p7
+C 0xA358 1, va hacia arriba o hacia un lado libre
+L 0xA363 no_cabe_de_alto_p8
+L 0xA366 no_cabe_de_alto_p9
+L 0xA36A no_cabe_de_lado empieza a rodear
+C 0xA36D como lo rodea: que obstaculo es
+C 0xA373 el maestro que el enemigo
+C 0xA379 el enemigo va: 0, a la derecha; 1, a la izquierda
+C 0xA37F como lo rodea: que obstaculo es
+L 0xA385 no_cabe_de_lado_p1
+C 0xA385 como lo rodea: que obstaculo es
+L 0xA389 no_cabe_de_lado_p2
+L 0xA38D no_cabe_de_lado_p3
+C 0xA38D el enemigo va: 0, a la derecha; 1, a la izquierda
+C 0xA393 como lo rodea: que obstaculo es
+L 0xA399 no_cabe_de_lado_p4
+C 0xA399 como lo rodea: que obstaculo es
+L 0xA39D no_cabe_de_lado_p5
+L 0xA39F no_cabe_de_lado_p6
+C 0xA39F lo que falta para pensar otra vez
+C 0xA3A2 como lo rodea: lo que le faltaba
+C 0xA3A5 lo que falta para pensar otra vez
+L 0xA3AA no_cabe_de_lado_p7
+C 0xA3AA el enemigo va: 0, a la derecha; 1, a la izquierda
+L 0xA3B5 no_cabe_de_lado_p8
+L 0xA3B8 no_cabe_de_lado_p9
+L 0xA3BC gasta_la_barra
+C 0xA3BC 0, ha llegado al final de las salas
+C 0xA3C2 la luz que parpadea al final
+C 0xA3D3 B caracteres
+L 0xA3D7 gasta_la_barra_p1
+C 0xA3D7 los pasos de sala que faltan para gastar una raya
+C 0xA3DE los pasos de sala que faltan para gastar una raya
+C 0xA3E1 los colores de los caracteres, tercio 1
+C 0xA3EA el bloque de la barra que se gasta
+L 0xA3ED gasta_la_barra_p2
+C 0xA3F0 ocho rayas por bloque
+L 0xA3F5 borra_una_raya
+C 0xA3F5 la raya de la barra que se gasta
+L 0xA3FB borra_una_raya_p1
+C 0xA3FE la raya siguiente
+L 0xA403 borra_una_raya_p2
+C 0xA40A la raya de la barra que se gasta
+C 0xA40D el bloque de la barra que se gasta
+C 0xA413 el bloque de la barra que se gasta
+L 0xA418 borra_una_raya_p3
+C 0xA419 0, ha llegado al final de las salas
+C 0xA41D DE, segun a quien le toque
+C 0xA420 5 en la cifra 3
+C 0xA423 E, cuantos; C, en que cifra; se suman sobre la propia pantalla
+C 0xA426 las dos voces
+L 0xA42A borra_una_raya_p4
+C 0xA42A la raya de la barra que se gasta
+C 0xA42E la raya de la barra que se gasta
+L 0xA431 borra_una_raya_p5
+C 0xA436 Uno de cada dos pasos: la sala se acerca
+C 0xA439 DE, segun a quien le toque
+C 0xA43C 1 en la cifra 2
+C 0xA43F E, cuantos; C, en que cifra; se suman sobre la propia pantalla
+L 0xA443 baja_a_los_enemigos Uno de cada dos pasos: la sala se acerca
+C 0xA443 para mover a los enemigos una vez si y otra no
+C 0xA44A para mover a los enemigos una vez si y otra no
+L 0xA44E baja_a_los_enemigos_p1
+C 0xA452 para mover a los enemigos una vez si y otra no
+L 0xA455 baja_a_los_enemigos_p2
+C 0xA456 La de la cosa A
+C 0xA459 1, escondido
+C 0xA45F si aun no ha llegado abajo
+C 0xA461 su linea
+C 0xA469 su linea
+C 0xA46C cuatro puntos mas cerca
+C 0xA46E su linea
+C 0xA471 el sprite 2: su linea
+C 0xA474 4 puntos mas abajo
+C 0xA476 el sprite 2: su linea
+L 0xA479 baja_a_los_enemigos_p3
+B 0xA47F ===== LOS GOLPES =====
+L 0xA47F puno hacia la derecha
+C 0xA47F Cero, la de las vasijas
+C 0xA485 1, esta pegando
+L 0xA488 puno_p1
+C 0xA488 el maestro
+C 0xA48A La de la cosa A
+C 0xA48D su columna
+C 0xA490 8 puntos mas a la derecha
+C 0xA492 su columna
+C 0xA495 la linea del maestro
+C 0xA498 24 puntos mas abajo
+C 0xA49C HL, la fila; A, la columna
+C 0xA49F C, a cero si no
+C 0xA4A3 el puno: 0, a la derecha; 1, a la izquierda
+L 0xA4A6 saca_el_brazo
+C 0xA4AB el puno: 0, a la derecha; 1, a la izquierda
+C 0xA4B1 Cero, la de las vasijas
+C 0xA4B4 mira si hay una vasija
+L 0xA4B9 saca_el_brazo_p1
+C 0xA4B9 Cero, la de las vasijas
+C 0xA4BC mira si hay una vasija
+L 0xA4BF saca_el_brazo_p2
+C 0xA4C1 1, esta pegando
+C 0xA4C4 del maestro, y pone la de pegar
+C 0xA4C7 la linea del maestro
+C 0xA4CA el sprite 3: su linea
+C 0xA4CD el sprite 2: su linea
+C 0xA4D2 su linea
+C 0xA4D7 el sprite 4: su linea
+C 0xA4DA la columna del maestro
+C 0xA4DD su columna
+C 0xA4E0 el sprite 2: su columna
+C 0xA4E4 el puno: 0, a la derecha; 1, a la izquierda
+L 0xA4EF saca_el_brazo_p3
+L 0xA4F2 saca_el_brazo_p4
+C 0xA4F2 el sprite 3: su columna
+C 0xA4F5 el sprite 4: su columna
+C 0xA4F9 1, es una patada
+C 0xA4FC hacia donde va ese enemigo
+C 0xA4FF el puno: 0, a la derecha; 1, a la izquierda
+C 0xA503 a los tres enemigos
+C 0xA506 1, escondido
+C 0xA50B voz B
+C 0xA50E el puno: 0, a la derecha; 1, a la izquierda
+C 0xA51A HL, el dibujo; DE, a donde
+L 0xA51E saca_el_brazo_p5
+C 0xA522 el dibujo del sprite 53
+C 0xA527 mirando a la izquierda
+L 0xA52B no_hay_sitio
+C 0xA52B la columna del maestro
+C 0xA52E su columna
+C 0xA531 1, esta pegando
+L 0xA535 suena_el_golpe voz B
+C 0xA535 la voz B
+C 0xA53B Si no suena otro mas importante
+L 0xA53F mira_a_quien_da a los tres enemigos
+C 0xA541 el primer enemigo
+C 0xA543 a que enemigo se mira
+C 0xA546 La de la cosa A
+C 0xA549 hacia donde va el primero: 1, arriba; 2, abajo; 3, a la izquierda; 4, a la derecha
+C 0xA54C A la altura, y luego a la distancia justa
+C 0xA54F el segundo enemigo
+C 0xA551 a que enemigo se mira
+C 0xA554 La de la cosa A
+C 0xA557 hacia donde va el segundo
+C 0xA55A A la altura, y luego a la distancia justa
+C 0xA55D Cero, la de las vasijas
+C 0xA562 el tercer enemigo
+C 0xA564 a que enemigo se mira
+C 0xA567 La de la cosa A
+C 0xA56A hacia donde va el tercero
+C 0xA56D A la altura, y luego a la distancia justa
+L 0xA570 mira_a_quien_da_p1
+L 0xA573 mira_si_da_a_ese A la altura, y luego a la distancia justa
+C 0xA573 1, escondido
+C 0xA57A la linea del maestro
+C 0xA57D 8 puntos mas abajo
+L 0xA57F mira_si_da_a_ese_p1
+C 0xA57F su linea
+L 0xA589 mira_si_da_a_ese_p2
+C 0xA58B hacia donde va ese enemigo
+L 0xA595 mira_si_da_a_ese_p3
+C 0xA5A0 1, es una patada
+C 0xA5A6 la columna del maestro
+C 0xA5A9 24 puntos mas a la izquierda
+L 0xA5AD mira_si_da_a_ese_p4
+C 0xA5AD la columna del maestro
+L 0xA5B4 mira_si_da_a_ese_p5
+C 0xA5B4 1, es una patada
+C 0xA5BA la columna del maestro
+C 0xA5BD 16 puntos mas a la izquierda
+L 0xA5C1 mira_si_da_a_ese_p6
+C 0xA5C1 la columna del maestro
+L 0xA5C8 mira_si_da_a_ese_p7
+C 0xA5CD 1, es una patada
+C 0xA5D3 la columna del maestro
+C 0xA5D6 16 puntos mas a la derecha
+L 0xA5DA mira_si_da_a_ese_p8
+C 0xA5DA la columna del maestro
+C 0xA5DD 24 puntos mas a la derecha
+L 0xA5E1 mira_si_da_a_ese_p9
+C 0xA5E1 1, es una patada
+C 0xA5E7 la columna del maestro
+C 0xA5EA 8 puntos mas a la derecha
+L 0xA5EE mira_si_da_a_ese_p10
+C 0xA5EE la columna del maestro
+C 0xA5F1 16 puntos mas a la derecha
+L 0xA5F3 mira_si_da_a_ese_p11
+C 0xA5F3 su columna
+L 0xA5FD el_enemigo_le_da_al_maestro
+C 0xA604 la columna del maestro
+C 0xA607 4 puntos mas a la derecha
+L 0xA609 el_enemigo_le_da_al_maestro_p1
+C 0xA609 su columna
+C 0xA60C solo la primera vez
+L 0xA614 el_enemigo_le_da_al_maestro_p2
+C 0xA614 la columna del maestro
+C 0xA617 4 puntos mas a la izquierda
+L 0xA61B le_ha_dado
+C 0xA61B los golpes que le quedan al primero
+C 0xA61E a que enemigo se mira
+C 0xA621 ¿el primero?
+C 0xA623 Los rojos caen con el puno; los azules, con la patada
+C 0xA626 ¿el segundo?
+C 0xA62B Los rojos caen con el puno; los azules, con la patada
+L 0xA62D le_ha_dado_p1
+C 0xA62D su color
+C 0xA632 Los rojos caen con el puno; los azules, con la patada
+C 0xA636 lo que falta para mover a los enemigos
+C 0xA639 voz B
+L 0xA63D segun_de_que_color_es Los rojos caen con el puno; los azules, con la patada
+C 0xA63D rojo oscuro
+C 0xA63F su color
+C 0xA644 azul
+C 0xA646 1, es una patada
+C 0xA64A de rojo a azul, o al reves
+L 0xA64D segun_de_que_color_es_p1
+C 0xA64D 1, es una patada
+L 0xA654 cambia_de_color de rojo a azul, o al reves
+C 0xA654 su color
+C 0xA657 su color
+C 0xA65A el sprite 2: su color
+C 0xA65D tanto si juega uno como si juegan dos
+C 0xA669 lo que falta para mover a los enemigos
+L 0xA672 cambia_de_color_p1
+L 0xA674 fuera_de_la_pantalla
+C 0xA674 1, escondido
+C 0xA678 el sprite 2: 1, escondido
+C 0xA67C el sprite 2: su linea
+C 0xA67F el sprite 2: su columna
+C 0xA682 a que enemigo se mira
+C 0xA685 ¿el primero?
+C 0xA689 ¿el segundo?
+C 0xA68E 1, el tercer enemigo esta saliendo
+L 0xA693 fuera_de_la_pantalla_p1
+C 0xA693 Cero, la de las vasijas
+C 0xA699 1, el segundo enemigo esta saliendo
+L 0xA69E fuera_de_la_pantalla_p2
+C 0xA69F 0, el segundo enemigo espera para salir
+L 0xA6A2 fuera_de_la_pantalla_p3
+C 0xA6A2 lo que queda de la nube de cada golpe
+C 0xA6A7 durante 128 cuadros
+L 0xA6A9 fuera_de_la_pantalla_p4
+C 0xA6A9 Cero, la de las vasijas
+C 0xA6AF 1, el primer enemigo esta saliendo
+L 0xA6B4 fuera_de_la_pantalla_p5
+C 0xA6B5 0, el primer enemigo espera para salir
+L 0xA6B8 fuera_de_la_pantalla_p6
+C 0xA6B8 lo que queda de la nube de cada golpe
+L 0xA6BD deja_una_nube durante 128 cuadros
+C 0xA6BD A, cual; B y C, donde; D, el color
+C 0xA6C0 la voz C
+C 0xA6C6 Si no suena otro mas importante
+C 0xA6C9 DE, segun a quien le toque
+C 0xA6CF 0, ya no queda nadie por tumbar: los que caigan de mas valen 80
+C 0xA6D3 para acabar la fase
+C 0xA6D5 8 en la cifra 2
+L 0xA6DA uno_menos para acabar la fase
+C 0xA6DA E, cuantos; C, en que cifra; se suman sobre la propia pantalla
+C 0xA6DD 1, quedan enemigos por tumbar
+C 0xA6E8 Tambien sobre la pantalla
+C 0xA6EF 1, quedan enemigos por tumbar
+C 0xA6F2 las dos voces
+C 0xA6F5 5 en la cifra 3
+L 0xA6F8 puntos_por_el_golpe
+C 0xA6F8 DE, segun a quien le toque
+C 0xA6FB E, cuantos; C, en que cifra; se suman sobre la propia pantalla
+L 0xA6FF musica_de_fase_hecha_2 las dos voces
+L 0xA702 pone_dos_voces HL, las dos seguidas
+C 0xA702 la voz A
+C 0xA708 18 bytes
+L 0xA70B ruido_de_volar voz B
+C 0xA70B la voz B
+L 0xA711 pone_un_sonido Si no suena otro mas importante
+C 0xA712 el primer byte es la importancia
+C 0xA717 9 bytes
+L 0xA71A puno_hacia_la_izquierda
+C 0xA71C 1, al pegar se echa atras
+C 0xA71F Cero, la de las vasijas
+C 0xA724 1, esta pegando
+L 0xA727 puno_hacia_la_izquierda_p1
+C 0xA72E 1, esta pegando
+L 0xA732 puno_hacia_la_izquierda_p2
+C 0xA732 el maestro
+C 0xA734 La de la cosa A
+C 0xA737 su columna
+C 0xA73A 8 puntos mas a la izquierda
+C 0xA73C su columna
+C 0xA73F la linea del maestro
+C 0xA742 24 puntos mas abajo
+C 0xA746 HL, la fila; A, la columna
+C 0xA749 C, a cero si no
+C 0xA74E el puno: 0, a la derecha; 1, a la izquierda
+L 0xA754 mira_el_boton_de_la_patada el segundo boton o GRAPH
+C 0xA754 1, se puede pegar
+C 0xA75B A, cual; con el bit 7, su boton
+C 0xA762 1, el de la patada sigue apretado
+L 0xA767 mira_el_boton_de_la_patada_p1
+C 0xA767 1, el de la patada sigue apretado
+C 0xA76F 1, el de la patada sigue apretado
+L 0xA774 mira_el_boton_de_la_patada_p2
+C 0xA776 la fila C
+C 0xA77E 1, la tecla GRAPH sigue apretada
+L 0xA782 mira_el_boton_de_la_patada_p3
+C 0xA782 1, la tecla GRAPH sigue apretada
+C 0xA789 1, la tecla GRAPH sigue apretada
+L 0xA78C mira_el_boton_de_la_patada_p4
+C 0xA78C hacia donde mira el maestro: 0, a la derecha; 1, a la izquierda
+L 0xA796 mira_el_boton_de_la_patada_p5
+C 0xA796 hacia la derecha
+L 0xA79A patada hacia la derecha
+C 0xA79A Cero, la de las vasijas
+C 0xA7A0 1, esta pegando
+L 0xA7A3 patada_p1
+C 0xA7A3 el maestro
+C 0xA7A5 La de la cosa A
+C 0xA7A8 su columna
+C 0xA7AB 16 puntos mas a la derecha
+C 0xA7AD su columna
+C 0xA7B0 su linea
+C 0xA7B3 24 puntos mas abajo
+C 0xA7B7 HL, la fila; A, la columna
+C 0xA7BA C, a cero si no
+C 0xA7BE la patada: 0, a la derecha; 1, a la izquierda
+L 0xA7C1 saca_la_pierna
+C 0xA7C6 la patada: 0, a la derecha; 1, a la izquierda
+C 0xA7CC Cero, la de las vasijas
+C 0xA7CF mira si hay una vasija
+L 0xA7D4 saca_la_pierna_p1
+C 0xA7D4 Cero, la de las vasijas
+C 0xA7D7 mira si hay una vasija
+L 0xA7DA saca_la_pierna_p2
+C 0xA7DC 1, esta pegando
+C 0xA7DF del maestro, y pone la de pegar
+C 0xA7E2 la linea del maestro
+C 0xA7E5 el sprite 2: su linea
+C 0xA7EA su linea
+C 0xA7EF el sprite 3: su linea
+C 0xA7F2 el sprite 4: su linea
+C 0xA7F5 la columna del maestro
+C 0xA7F8 el sprite 4: su columna
+C 0xA7FC la patada: 0, a la derecha; 1, a la izquierda
+L 0xA807 saca_la_pierna_p3
+L 0xA80A saca_la_pierna_p4
+C 0xA80A su columna
+C 0xA80D el sprite 2: su columna
+C 0xA810 el sprite 3: su columna
+C 0xA815 1, es una patada
+C 0xA818 la patada: 0, a la derecha; 1, a la izquierda
+C 0xA81D hacia donde va ese enemigo
+C 0xA820 a los tres enemigos
+C 0xA823 1, escondido
+C 0xA828 voz B
+C 0xA82B la patada: 0, a la derecha; 1, a la izquierda
+C 0xA837 HL, el dibujo; DE, a donde
+L 0xA83B saca_la_pierna_p5
+C 0xA83F el dibujo del sprite 53
+C 0xA844 mirando a la izquierda
+L 0xA848 saca_la_pierna_p6
+C 0xA848 la columna del maestro
+C 0xA84B su columna
+C 0xA84E 1, esta pegando
+L 0xA852 sube_B_sprites_del_reves mirando a la izquierda
+C 0xA852 le da tiempo al chip de video
+L 0xA853 sube_B_sprites_del_reves_p1
+C 0xA854 Punto a punto
+C 0xA857 un renglon de la pantalla
+L 0xA85F patada_hacia_la_izquierda
+C 0xA861 1, al pegar se echa atras
+C 0xA864 Cero, la de las vasijas
+C 0xA869 1, esta pegando
+L 0xA86C patada_hacia_la_izquierda_p1
+C 0xA873 1, esta pegando
+L 0xA877 patada_hacia_la_izquierda_p2
+C 0xA877 el maestro
+C 0xA879 La de la cosa A
+C 0xA87C su columna
+C 0xA87F 16 puntos mas a la izquierda
+C 0xA881 su columna
+C 0xA884 su linea
+C 0xA887 24 puntos mas abajo
+C 0xA88B HL, la fila; A, la columna
+C 0xA88E C, a cero si no
+C 0xA893 la patada: 0, a la derecha; 1, a la izquierda
+B 0xBBD1 ===== EL SONIDO =====
+L 0xBBD1 toca_las_tres_voces
+C 0xBBD3 el registro del volumen de esa voz
+C 0xBBD8 el registro del tono, parte fina
+C 0xBBDC el registro del tono, parte gruesa
+C 0xBBDF la voz A
+C 0xBBE5 la que toque
+L 0xBBEA toca_las_tres_voces_p1
+C 0xBBEA a la mesa de trabajo
+C 0xBBED tono si, ruido no
+C 0xBBF0 la que esta en la mesa de trabajo
+C 0xBBF3 en su sitio
+L 0xBBF6 voz_B
+C 0xBBF8 el registro del volumen de esa voz
+C 0xBBFD el registro del tono, parte fina
+C 0xBC01 el registro del tono, parte gruesa
+C 0xBC04 la voz B
+C 0xBC0A la que toque
+L 0xBC0F voz_B_p1
+C 0xBC0F a la mesa de trabajo
+C 0xBC12 igual
+C 0xBC15 la que esta en la mesa de trabajo
+C 0xBC18 en su sitio
+L 0xBC1B voz_C
+C 0xBC1D el registro del volumen de esa voz
+C 0xBC22 el registro del tono, parte fina
+C 0xBC26 el registro del tono, parte gruesa
+C 0xBC29 la voz C
+C 0xBC2F la que toque
+L 0xBC33 voz_C_p1
+C 0xBC33 a la mesa de trabajo
+C 0xBC36 igual
+C 0xBC39 la que esta en la mesa de trabajo
+C 0xBC3C en su sitio
+L 0xBC40 avanza_la_voz la que esta en la mesa de trabajo
+C 0xBC40 la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBC44 la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBC48 la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBC4B la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBC4E la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBC51 ¿se acabo la nota?
+C 0xBC55 ¿le queda un cuadro?
+C 0xBC57 de la nota que suena
+L 0xBC59 silencio
+C 0xBC59 la que toque
+C 0xBC5C la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+L 0xBC5F cambia_el_volumen de la nota que suena
+C 0xBC60 la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBC63 la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBC67 hasta 14
+L 0xBC6B siguiente_nota
+C 0xBC6B la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBC6F la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBC77 dos bytes por nota
+C 0xBC85 la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBC88 la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBC8D la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBC93 fin
+C 0xBC99 la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+L 0xBC9D nota_o_silencio
+C 0xBCA1 el registro del tono, parte fina
+C 0xBCAA el registro del tono, parte gruesa
+C 0xBCB3 la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBCB7 el registro del volumen de esa voz
+C 0xBCBD la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBCC0 la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+L 0xBCC2 calla_la_voz la que toque
+C 0xBCC4 el registro del volumen de esa voz
+L 0xBCCB calla_otras_dos_sin_usar
+C 0xBCCB el registro del volumen de esa voz
+C 0xBCCE el registro del volumen de esa voz
+L 0xBCD2 calla_otras_dos_sin_usar_p1
+C 0xBCD2 la que toque
+L 0xBCD9 suma_al_volumen hasta 14
+C 0xBCD9 el registro del volumen de esa voz
+C 0xBCE1 no pasa de 14
+L 0xBCE8 suma_al_volumen_p1
+C 0xBCE8 el registro del volumen de esa voz
+L 0xBCEF suma_al_volumen_p2
+L 0xBCF3 abre_la_voz_A tono si, ruido no
+L 0xBD03 abre_la_voz_B igual
+L 0xBD13 abre_la_voz_C igual
+L 0xBD23 coge_la_voz_A a la mesa de trabajo
+C 0xBD23 la voz A
+C 0xBD26 nueve bytes
+L 0xBD28 coge_la_voz_B a la mesa de trabajo
+C 0xBD28 la voz B
+C 0xBD2B nueve bytes
+L 0xBD2D coge_la_voz_C a la mesa de trabajo
+C 0xBD2D la voz C
+L 0xBD30 a_la_mesa_de_trabajo nueve bytes
+C 0xBD30 la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBD36 9 bytes
+L 0xBD39 deja_la_voz_A en su sitio
+C 0xBD39 la voz A
+C 0xBD3C nueve bytes
+L 0xBD3E deja_la_voz_B en su sitio
+C 0xBD3E la voz B
+C 0xBD41 nueve bytes
+L 0xBD43 deja_la_voz_C en su sitio
+C 0xBD43 la voz C
+L 0xBD46 de_la_mesa_de_trabajo nueve bytes
+C 0xBD46 la voz que se toca: si suena, lo que falta, por donde va, su tempo y su volumen
+C 0xBD4C 9 bytes

@@ -1,0 +1,6 @@
+# Puntos de entrada que el trazado NO puede deducir solo.
+0x8010   # INIT
+0x81D8   # el gancho de la interrupcion
+0x9190   # no se llama nunca
+0xA30E   # no se llama nunca
+0xBCCB   # no se llama nunca
